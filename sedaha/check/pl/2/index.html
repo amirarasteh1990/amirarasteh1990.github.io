@@ -75,8 +75,8 @@ try{s=localStorage.getItem(K)}catch(e){}u=q?q[1].toLowerCase():s;
 if(!u||!L[u]&&u!=="x-extract"){var b=String((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=b.split("-")[0];
 if(c==="pt")c=/-br\b/.test(b)?"pt-br":"pt";else if(c==="nb"||c==="nn")c="no";else if(c==="zh"&&/-(tw|hk|mo|hant)/.test(b))c="";u=L[c]?c:"en"}
 window.__ui=u;window.__UI_RTL=R;
-if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=1f960a44"><\/script>')}})();</script>
-<script src="/assets/js/i18n.js?v=1f960a44" defer></script>
+if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=b31a22d5"><\/script>')}})();</script>
+<script src="/assets/js/i18n.js?v=b31a22d5" defer></script>
 <script>/* Books tab -> the Opening this reader last opened (reader.js, lang-mine.js) */
 document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.getItem("sedaha-lang-url");if(!u||!/^\/sedaha\/read\/([a-z-]+\/)?$/.test(u)||location.pathname.indexOf("/sedaha/")===0)return;var a=document.querySelector('.appnav a[href="/sedaha/"]');if(a)a.href=u}catch(e){}});</script>
 <link rel="manifest" href="/manifest.webmanifest">
@@ -149,7 +149,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <h2 class="nc-gh nc-gh-q" id="g5"><span class="nc-num">5</span> <span>Narrator jest tu zdenerwowany. Czy każdy fragment brzmi naturalnie po polsku?</span></h2>
     <div class="nc-item" role="group" aria-labelledby="l1" data-id="04b/1320#nerv" data-note-on="change">
       <div class="reader nc-text" lang="pl" dir="ltr"><p class="nc-line" id="l1">Drżącymi rękami przeglądałem szybko ghazale, żeby znaleźć bejt Hafeza, który — podobnie jak tamten obraz, o którym mówiła tamta druga dziewczyna — przyprawiałby nas o coraz większego pierdolca, im głębiej byśmy się w niego zanurzali.</p></div>
-      <p class="nc-note">powtarza wulgarne słowo, które jakaś dziewczyna wymyśliła o pewnym obrazie</p>
+      <p class="nc-note">powtarza wulgarne słowo, które jakaś dziewczyna wymyśliła o pewnym obrazie · bejt = dwuwersowa strofa perskiego wiersza</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l1">
         <label><input type="radio" name="v1" value="ok"> Dobrze</label>
         <label><input type="radio" name="v1" value="change"> Do zmiany</label>
@@ -259,7 +259,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <h2 class="nc-gh nc-gh-q" id="g8"><span class="nc-num">8</span> <span>Wspomnienie obluzowuje się jak śruba ze zdartym gwintem. Czy ten obraz jest jasny?</span></h2>
     <p class="nc-gq">W książce:</p>
     <div class="nc-item" role="group" aria-labelledby="l9" data-id="03/0675#screw" data-note-on="change">
-      <div class="reader nc-text" lang="pl" dir="ltr"><p class="nc-line" id="l9">Potem, niczym śruba ze zdartym gwintem, tamten obraz nie był już związany z mrokiem za zamkniętymi drzwiami naszego domu.</p></div>
+      <div class="reader nc-text" lang="pl" dir="ltr"><p class="nc-line" id="l9">Potem, niczym śruba ze zdartym gwintem, tamten obraz nie był już związany z mrokiem za zamkniętymi drzwiami naszego domu. Ilekroć masa ciemności osiadała na cienkiej warstwie światła, wbrew sobie byłem wciągany z powrotem w mrok, w którym kiedyś stałem uwięziony za drzwiami naszego domu.</p></div>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l9">
         <label><input type="radio" name="v9" value="ok"> Dobrze</label>
         <label><input type="radio" name="v9" value="change"> Do zmiany</label>
@@ -407,7 +407,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l20" data-id="04b/0742#poem" data-note-on="change">
       <div class="reader nc-text" lang="pl" dir="ltr"><p class="nc-line" id="l20">Za ukochaną i ojczyzną tak gorzko zapłaczę, że ze świata i drogę, i obyczaj podróży...</p></div>
-      <p class="nc-note">wers Hafeza, klasycznego poety perskiego; urwany jak w książce</p>
+      <p class="nc-note">wers Hafeza, klasycznego poety perskiego; tu ona mu przerywa. Dalej w książce pada cały wers: „Za ukochaną i ojczyzną tak gorzko zapłaczę, że ze świata usunę i drogę, i obyczaj podróży.”</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l20">
         <label><input type="radio" name="v20" value="ok"> Dobrze</label>
         <label><input type="radio" name="v20" value="change"> Do zmiany</label>
@@ -540,6 +540,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <span class="foot-link is-tab"> &middot; <a href="/support/">Support</a></span>
     <span class="foot-link"> &middot; <a href="/license.html">License</a></span>
     <span class="foot-link"> &middot; <a href="/thanks/">Thanks</a></span>
+    <span class="foot-link"> &middot; <a href="/about/">About</a></span>
     <span class="foot-link"> &middot; <a href="https://t.me/Sounds_AmirArasteh">Telegram</a></span>
     <br>Contact: <a href="mailto:amirarasteh.art@gmail.com">amirarasteh.art@gmail.com</a>
   </div>

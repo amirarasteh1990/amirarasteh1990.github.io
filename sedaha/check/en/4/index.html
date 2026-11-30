@@ -75,8 +75,8 @@ try{s=localStorage.getItem(K)}catch(e){}u=q?q[1].toLowerCase():s;
 if(!u||!L[u]&&u!=="x-extract"){var b=String((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=b.split("-")[0];
 if(c==="pt")c=/-br\b/.test(b)?"pt-br":"pt";else if(c==="nb"||c==="nn")c="no";else if(c==="zh"&&/-(tw|hk|mo|hant)/.test(b))c="";u=L[c]?c:"en"}
 window.__ui=u;window.__UI_RTL=R;
-if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=1f960a44"><\/script>')}})();</script>
-<script src="/assets/js/i18n.js?v=1f960a44" defer></script>
+if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=b31a22d5"><\/script>')}})();</script>
+<script src="/assets/js/i18n.js?v=b31a22d5" defer></script>
 <script>/* Books tab -> the Opening this reader last opened (reader.js, lang-mine.js) */
 document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.getItem("sedaha-lang-url");if(!u||!/^\/sedaha\/read\/([a-z-]+\/)?$/.test(u)||location.pathname.indexOf("/sedaha/")===0)return;var a=document.querySelector('.appnav a[href="/sedaha/"]');if(a)a.href=u}catch(e){}});</script>
 <link rel="manifest" href="/manifest.webmanifest">
@@ -550,6 +550,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l33" data-id="03/0517#natur" data-note-on="change">
       <div class="reader nc-text" lang="en" dir="ltr"><p class="nc-line" id="l33">– Leopard Farid can't even make up his own mind. One minute he's pulling murderous moves; the next he's saying, "Oh, blood. That made my skin crawl."</p></div>
+      <p class="nc-note">"murderous moves" = rash, wild stunts (a running joke)</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l33">
         <label><input type="radio" name="v33" value="ok"> Correct</label>
         <label><input type="radio" name="v33" value="change"> Needs change</label>
@@ -610,6 +611,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l38" data-id="04b/0160#natur" data-note-on="change">
       <div class="reader nc-text" lang="en" dir="ltr"><p class="nc-line" id="l38">– Objectively, just because we arrived a few days late, these Tehran kids, who only got into AmirKabir thanks to localization, act like we're the ones who came in through a quota, not them. Objectively.</p></div>
+      <p class="nc-note">"localization" = regional quota system for university places</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l38">
         <label><input type="radio" name="v38" value="ok"> Correct</label>
         <label><input type="radio" name="v38" value="change"> Needs change</label>
@@ -622,6 +624,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l39" data-id="04b/0171#natur" data-note-on="change">
       <div class="reader nc-text" lang="en" dir="ltr"><p class="nc-line" id="l39">– Man, don't talk to this one so politely; it'll go to his head. We took all those practice tests and ended up roommates with this antique.</p></div>
+      <p class="nc-note">"antique" = odd, weird person (mocking slang, a running joke)</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l39">
         <label><input type="radio" name="v39" value="ok"> Correct</label>
         <label><input type="radio" name="v39" value="change"> Needs change</label>
@@ -657,7 +660,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
       </p>
     </div>
     <div class="nc-item" role="group" aria-labelledby="l42" data-id="04b/0616#natur" data-note-on="change">
-      <div class="reader nc-text" lang="en" dir="ltr"><p class="nc-line" id="l42">– Fine, Eagle Eye, fine. Now don't stick your glasses into the laptop.</p></div>
+      <div class="reader nc-text" lang="en" dir="ltr"><p class="nc-line" id="l42">– Fine, Eagle Eye, fine. Now don't press your glasses against the screen.</p></div>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l42">
         <label><input type="radio" name="v42" value="ok"> Correct</label>
         <label><input type="radio" name="v42" value="change"> Needs change</label>
@@ -706,6 +709,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l46" data-id="04b/0882#natur" data-note-on="change">
       <div class="reader nc-text" lang="en" dir="ltr"><p class="nc-line" id="l46">– Now say whatever you want, but keep the final beit in mind.</p></div>
+      <p class="nc-note">beit = a two-line verse of a Persian poem</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l46">
         <label><input type="radio" name="v46" value="ok"> Correct</label>
         <label><input type="radio" name="v46" value="change"> Needs change</label>
@@ -786,6 +790,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <span class="foot-link is-tab"> &middot; <a href="/support/">Support</a></span>
     <span class="foot-link"> &middot; <a href="/license.html">License</a></span>
     <span class="foot-link"> &middot; <a href="/thanks/">Thanks</a></span>
+    <span class="foot-link"> &middot; <a href="/about/">About</a></span>
     <span class="foot-link"> &middot; <a href="https://t.me/Sounds_AmirArasteh">Telegram</a></span>
     <br>Contact: <a href="mailto:amirarasteh.art@gmail.com">amirarasteh.art@gmail.com</a>
   </div>

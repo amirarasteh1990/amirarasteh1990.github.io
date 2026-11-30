@@ -75,8 +75,8 @@ try{s=localStorage.getItem(K)}catch(e){}u=q?q[1].toLowerCase():s;
 if(!u||!L[u]&&u!=="x-extract"){var b=String((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=b.split("-")[0];
 if(c==="pt")c=/-br\b/.test(b)?"pt-br":"pt";else if(c==="nb"||c==="nn")c="no";else if(c==="zh"&&/-(tw|hk|mo|hant)/.test(b))c="";u=L[c]?c:"en"}
 window.__ui=u;window.__UI_RTL=R;
-if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=1f960a44"><\/script>')}})();</script>
-<script src="/assets/js/i18n.js?v=1f960a44" defer></script>
+if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=b31a22d5"><\/script>')}})();</script>
+<script src="/assets/js/i18n.js?v=b31a22d5" defer></script>
 <script>/* Books tab -> the Opening this reader last opened (reader.js, lang-mine.js) */
 document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.getItem("sedaha-lang-url");if(!u||!/^\/sedaha\/read\/([a-z-]+\/)?$/.test(u)||location.pathname.indexOf("/sedaha/")===0)return;var a=document.querySelector('.appnav a[href="/sedaha/"]');if(a)a.href=u}catch(e){}});</script>
 <link rel="manifest" href="/manifest.webmanifest">
@@ -640,6 +640,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l41" data-id="04b/0160#natur" data-note-on="change">
       <div class="reader nc-text" lang="ko" dir="ltr"><p class="nc-line" id="l41">지역화 덕분에야 아미르카비르에 들어온 그 테헤란 애들이, 마치 쿼터로 들어온 게 그쪽이 아니라 우리인 것처럼 굴어, 객관적으로.</p></div>
+      <p class="nc-note">“지역화” = 대학 정원을 지역별로 나누는 할당제</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l41">
         <label><input type="radio" name="v41" value="ok"> 맞아요</label>
         <label><input type="radio" name="v41" value="change"> 고쳐야 해요</label>
@@ -664,6 +665,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l43" data-id="04b/0175#natur" data-note-on="change">
       <div class="reader nc-text" lang="ko" dir="ltr"><p class="nc-line" id="l43">그래, 이 아라스테를 우습게 보지 마, 저렇게 맹해 보여도 콩쿠르 등수가 74등이었어.</p></div>
+      <p class="nc-note">콩쿠르: 이란의 전국 대학 입학시험</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l43">
         <label><input type="radio" name="v43" value="ok"> 맞아요</label>
         <label><input type="radio" name="v43" value="change"> 고쳐야 해요</label>
@@ -795,7 +797,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
       </p>
     </div>
     <div class="nc-item" role="group" aria-labelledby="l54" data-id="04b/0616#natur" data-note-on="change">
-      <div class="reader nc-text" lang="ko" dir="ltr"><p class="nc-line" id="l54">알았어 독수리눈, 알았다고. 자, 안경을 노트북에 처박지나 마.</p></div>
+      <div class="reader nc-text" lang="ko" dir="ltr"><p class="nc-line" id="l54">알았어 독수리눈, 알았다고. 자, 안경을 화면에 바짝 붙이지나 마.</p></div>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l54">
         <label><input type="radio" name="v54" value="ok"> 맞아요</label>
         <label><input type="radio" name="v54" value="change"> 고쳐야 해요</label>
@@ -948,6 +950,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <span class="foot-link is-tab"> &middot; <a href="/support/">Support</a></span>
     <span class="foot-link"> &middot; <a href="/license.html">License</a></span>
     <span class="foot-link"> &middot; <a href="/thanks/">Thanks</a></span>
+    <span class="foot-link"> &middot; <a href="/about/">About</a></span>
     <span class="foot-link"> &middot; <a href="https://t.me/Sounds_AmirArasteh">Telegram</a></span>
     <br>Contact: <a href="mailto:amirarasteh.art@gmail.com">amirarasteh.art@gmail.com</a>
   </div>

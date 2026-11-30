@@ -50,6 +50,7 @@ LINKS = [
     ("license",   "/license.html", "License"),
     # everyone who helped (author 2026-11-23); the books point here instead of naming reviewers
     ("thanks",    "/thanks/",      "Thanks"),
+    ("about",     "/about/",       "About"),
     ("telegram",  "https://t.me/Sounds_AmirArasteh", "Telegram"),
 ]
 
@@ -118,6 +119,7 @@ PAGES = [
     ("license.html",                      dict(omit="license")),
     ("support/index.html",                dict(omit="support")),
     ("thanks/index.html",                 dict(omit="thanks")),
+    ("about/index.html",                  dict(omit="about")),
     ("comments/index.html",               dict(omit="guestbook")),
     # the footer's Paintings link points at the index again, so it is the INDEX
     # that omits it as a self-link; each gallery keeps it as the way back up

@@ -231,7 +231,8 @@
        Each Opening page says the same in its own language, from the book's copyright
        page; the whole notice is inside every file and on the License page. */
     if ((L.files && L.files.length) || soon) {
-      var terms = el('p', 'muted-note dl-terms', 'The complete file may be shared freely, ' +
+      result.appendChild(el('p', 'muted-note dl-terms', 'Printed edition: coming soon.'));
+      var terms =el('p', 'muted-note dl-terms', 'The complete file may be shared freely, ' +
         'unchanged. Short excerpts may be quoted if each names its source: the book’s ' +
         'title, the author’s name and arasteh.art. ');
       var lic = el('a', null, 'License');

@@ -75,8 +75,8 @@ try{s=localStorage.getItem(K)}catch(e){}u=q?q[1].toLowerCase():s;
 if(!u||!L[u]&&u!=="x-extract"){var b=String((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=b.split("-")[0];
 if(c==="pt")c=/-br\b/.test(b)?"pt-br":"pt";else if(c==="nb"||c==="nn")c="no";else if(c==="zh"&&/-(tw|hk|mo|hant)/.test(b))c="";u=L[c]?c:"en"}
 window.__ui=u;window.__UI_RTL=R;
-if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=1f960a44"><\/script>')}})();</script>
-<script src="/assets/js/i18n.js?v=1f960a44" defer></script>
+if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=b31a22d5"><\/script>')}})();</script>
+<script src="/assets/js/i18n.js?v=b31a22d5" defer></script>
 <script>/* Books tab -> the Opening this reader last opened (reader.js, lang-mine.js) */
 document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.getItem("sedaha-lang-url");if(!u||!/^\/sedaha\/read\/([a-z-]+\/)?$/.test(u)||location.pathname.indexOf("/sedaha/")===0)return;var a=document.querySelector('.appnav a[href="/sedaha/"]');if(a)a.href=u}catch(e){}});</script>
 <link rel="manifest" href="/manifest.webmanifest">
@@ -521,6 +521,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l31" data-id="03/0517#natur" data-note-on="change">
       <div class="reader nc-text" lang="nl" dir="ltr"><p class="nc-line" id="l31">Het ene moment haalt hij moorddadige capriolen uit; het volgende zegt hij: ‘Oei, bloed. Daar krijg ik de kriebels van.’</p></div>
+      <p class="nc-note">"moorddadige capriolen" = roekeloze, wilde stunts (een terugkerende grap)</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l31">
         <label><input type="radio" name="v31" value="ok"> Klopt</label>
         <label><input type="radio" name="v31" value="change"> Moet anders</label>
@@ -581,6 +582,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l36" data-id="04b/0160#natur" data-note-on="change">
       <div class="reader nc-text" lang="nl" dir="ltr"><p class="nc-line" id="l36">– Objectief gezien, alleen maar omdat we een paar dagen later aankwamen, doen die Teheraanse jochies – die zelf alleen maar dankzij de lokalisering AmirKabir in konden – alsof wij degenen zijn die via een quotum binnenkwamen, en niet zij. Objectief gezien.</p></div>
+      <p class="nc-note">"lokalisering" = regionaal quotasysteem voor studieplaatsen aan de universiteit</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l36">
         <label><input type="radio" name="v36" value="ok"> Klopt</label>
         <label><input type="radio" name="v36" value="change"> Moet anders</label>
@@ -593,6 +595,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l37" data-id="04b/0175#natur" data-note-on="change">
       <div class="reader nc-text" lang="nl" dir="ltr"><p class="nc-line" id="l37">– Ja. Laat je niet misleiden door deze Arasteh; zo onnozel als hij is, was zijn Konkoer-plaatsing vierenzeventig.</p></div>
+      <p class="nc-note">Konkoer: het landelijke toelatingsexamen voor de universiteit in Iran</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l37">
         <label><input type="radio" name="v37" value="ok"> Klopt</label>
         <label><input type="radio" name="v37" value="change"> Moet anders</label>
@@ -737,6 +740,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l49" data-id="04b/0882#natur" data-note-on="change">
       <div class="reader nc-text" lang="nl" dir="ltr"><p class="nc-line" id="l49">– Zeg nu wat je maar wilt, maar houd het laatste beit in gedachten.</p></div>
+      <p class="nc-note">beit = een vers van twee regels uit een Perzisch gedicht</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l49">
         <label><input type="radio" name="v49" value="ok"> Klopt</label>
         <label><input type="radio" name="v49" value="change"> Moet anders</label>
@@ -829,6 +833,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <span class="foot-link is-tab"> &middot; <a href="/support/">Support</a></span>
     <span class="foot-link"> &middot; <a href="/license.html">License</a></span>
     <span class="foot-link"> &middot; <a href="/thanks/">Thanks</a></span>
+    <span class="foot-link"> &middot; <a href="/about/">About</a></span>
     <span class="foot-link"> &middot; <a href="https://t.me/Sounds_AmirArasteh">Telegram</a></span>
     <br>Contact: <a href="mailto:amirarasteh.art@gmail.com">amirarasteh.art@gmail.com</a>
   </div>

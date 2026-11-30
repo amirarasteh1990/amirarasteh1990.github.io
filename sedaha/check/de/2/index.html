@@ -75,8 +75,8 @@ try{s=localStorage.getItem(K)}catch(e){}u=q?q[1].toLowerCase():s;
 if(!u||!L[u]&&u!=="x-extract"){var b=String((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=b.split("-")[0];
 if(c==="pt")c=/-br\b/.test(b)?"pt-br":"pt";else if(c==="nb"||c==="nn")c="no";else if(c==="zh"&&/-(tw|hk|mo|hant)/.test(b))c="";u=L[c]?c:"en"}
 window.__ui=u;window.__UI_RTL=R;
-if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=1f960a44"><\/script>')}})();</script>
-<script src="/assets/js/i18n.js?v=1f960a44" defer></script>
+if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=b31a22d5"><\/script>')}})();</script>
+<script src="/assets/js/i18n.js?v=b31a22d5" defer></script>
 <script>/* Books tab -> the Opening this reader last opened (reader.js, lang-mine.js) */
 document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.getItem("sedaha-lang-url");if(!u||!/^\/sedaha\/read\/([a-z-]+\/)?$/.test(u)||location.pathname.indexOf("/sedaha/")===0)return;var a=document.querySelector('.appnav a[href="/sedaha/"]');if(a)a.href=u}catch(e){}});</script>
 <link rel="manifest" href="/manifest.webmanifest">
@@ -149,7 +149,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <h2 class="nc-gh nc-gh-q" id="g5"><span class="nc-num">5</span> <span>Der Erzähler ist hier nervös. Klingt jede Zeile in deiner Sprache natürlich?</span></h2>
     <div class="nc-item" role="group" aria-labelledby="l1" data-id="04b/1320#nerv" data-note-on="change">
       <div class="reader nc-text" lang="de" dir="ltr"><p class="nc-line" id="l1">Und mit zitternden Händen blätterte ich hektisch durch die Ghaselen, auf der Suche nach dem Beit von Hafez, bei dem ebenso wie bei dem Gemälde – wie jenes andere Mädchen gesagt hatte – der Mindfuck umso größer wird, je tiefer man darin versinkt</p></div>
-      <p class="nc-note">er wiederholt ein derbes Wort, das ein Mädchen für ein Gemälde benutzt hat</p>
+      <p class="nc-note">er wiederholt ein derbes Wort, das ein Mädchen für ein Gemälde benutzt hat · Beit = ein zweizeiliger Vers eines persischen Gedichts</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l1">
         <label><input type="radio" name="v1" value="ok"> Stimmt</label>
         <label><input type="radio" name="v1" value="change"> Änderung nötig</label>
@@ -259,7 +259,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <h2 class="nc-gh nc-gh-q" id="g8"><span class="nc-num">8</span> <span>Die Erinnerung löst sich wie eine Schraube mit ausgerissenem Gewinde. Ist das Bild klar?</span></h2>
     <p class="nc-gq">Im Buch:</p>
     <div class="nc-item" role="group" aria-labelledby="l9" data-id="03/0675#screw" data-note-on="change">
-      <div class="reader nc-text" lang="de" dir="ltr"><p class="nc-line" id="l9">Danach war jenes Bild, wie eine Schraube mit ausgerissenem Gewinde, nicht länger an die Dunkelheit hinter der geschlossenen Tür unseres Hauses gebunden.</p></div>
+      <div class="reader nc-text" lang="de" dir="ltr"><p class="nc-line" id="l9">Danach war jenes Bild, wie eine Schraube mit ausgerissenem Gewinde, nicht länger an die Dunkelheit hinter der geschlossenen Tür unseres Hauses gebunden. Wann immer sich eine Masse von Dunkelheit über eine dünne Lichtschicht legte, wurde ich gegen meinen Willen in jene Dunkelheit zurückgezogen, in der ich einst hinter unserer Haustür gefangen gestanden hatte.</p></div>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l9">
         <label><input type="radio" name="v9" value="ok"> Stimmt</label>
         <label><input type="radio" name="v9" value="change"> Änderung nötig</label>
@@ -407,7 +407,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l20" data-id="04b/0742#poem" data-note-on="change">
       <div class="reader nc-text" lang="de" dir="ltr"><p class="nc-line" id="l20">in Erinnerung an den Geliebten und die Heimat will ich so bitterlich weinen, dass aus der Welt Wege und Bräuche der Reise ...</p></div>
-      <p class="nc-note">eine Zeile von Hafez, einem klassischen persischen Dichter; abgebrochen wie im Buch</p>
+      <p class="nc-note">eine Zeile von Hafez, einem klassischen persischen Dichter; sie unterbricht ihn hier. Später im Buch wird die ganze Zeile gelesen: „In Erinnerung an Geliebte und Heimat will ich in so bitterem Gram weinen, dass ich aus der Welt Weg und Brauch des Reisens vertreibe.“</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l20">
         <label><input type="radio" name="v20" value="ok"> Stimmt</label>
         <label><input type="radio" name="v20" value="change"> Änderung nötig</label>
@@ -630,19 +630,6 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
         <textarea id="n36" name="n36" rows="2" maxlength="600" dir="auto"></textarea>
       </p>
     </div>
-    <div class="nc-item" role="group" aria-labelledby="l37" data-id="06/0253#word_" data-note-on="change">
-      <div class="reader nc-text" lang="de" dir="ltr"><p class="nc-line" id="l37">Geh jetzt und hol Sonnenblumenkerne für Ghassem und die anderen, sie wollen einen Film schauen.</p></div>
-      <p class="nc-note">"hol Sonnenblumenkerne" = geröstete Kerne zum Knabbern</p>
-      <div class="nc-verdict" role="radiogroup" aria-labelledby="l37">
-        <label><input type="radio" name="v37" value="ok"> Stimmt</label>
-        <label><input type="radio" name="v37" value="change"> Änderung nötig</label>
-        <label><input type="radio" name="v37" value="unsure"> Nicht sicher</label>
-      </div>
-      <p class="guestbook-field nc-notebox" hidden>
-        <label for="n37">Wie würdest du es sagen? <span class="nc-optional">(optional)</span></label>
-        <textarea id="n37" name="n37" rows="2" maxlength="600" dir="auto"></textarea>
-      </p>
-    </div>
   </section>
 
     <p class="guestbook-honeypot" aria-hidden="true">
@@ -683,6 +670,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <span class="foot-link is-tab"> &middot; <a href="/support/">Support</a></span>
     <span class="foot-link"> &middot; <a href="/license.html">License</a></span>
     <span class="foot-link"> &middot; <a href="/thanks/">Thanks</a></span>
+    <span class="foot-link"> &middot; <a href="/about/">About</a></span>
     <span class="foot-link"> &middot; <a href="https://t.me/Sounds_AmirArasteh">Telegram</a></span>
     <br>Contact: <a href="mailto:amirarasteh.art@gmail.com">amirarasteh.art@gmail.com</a>
   </div>
@@ -691,4 +679,4 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
 <script src="/assets/js/backtotop.js" defer></script>
 </body>
 </html>
-<!-- 37 rows -->
+<!-- 36 rows -->

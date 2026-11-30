@@ -374,4 +374,37 @@ const unset = await handle(fetchFile('/dl-stats?day=' + today,
   {headers: {Authorization: 'Bearer anything'}}), environment(), githubSuccess);
 assert(unset.status === 503, 'stats without a configured key did not refuse');
 
+// AI training crawlers (author 2026-11-30): refused and recorded as ai-blocked;
+// search engines, assistants fetching for a person and readers still get the file
+const aiEnv = Object.assign(environment(), {DOWNLOADS: store()});
+const claudeBot = await handle(fetchFile('/dl/books/Sedaha_Farsi.pdf', {headers: {'User-Agent':
+  'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)'}}),
+  aiEnv, githubSuccess);
+assert(claudeBot.status === 403 && !claudeBot.headers.get('Location'), 'a training crawler got the book');
+const [blockedEvent] = [...aiEnv.DOWNLOADS.rows.values()];
+assert(blockedEvent && blockedEvent.k === 'ai-blocked' && blockedEvent.a === 'Sedaha_Farsi.pdf',
+  'a refused crawler was not recorded as ai-blocked');
+for (const agent of ['Mozilla/5.0 (compatible; GPTBot/1.2; +https://openai.com/gptbot)',
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/145.0.0.0 (compatible; meta-externalagent/1.1)',
+  'Mozilla/5.0 AppleWebKit/537.36 (compatible; Reflectionbot/1.0; +https://reflection.ai/bot)',
+  'CCBot/2.0 (https://commoncrawl.org/faq/)', 'Mozilla/5.0 (Linux; Android 5.0) (compatible; Bytespider)']) {
+  const refused = await handle(fetchFile('/dl/paintings/Arasteh_boteh-jegheh_iran-i.jpg',
+    {headers: {'User-Agent': agent}}), aiEnv, githubSuccess);
+  assert(refused.status === 403, 'a training crawler got through: ' + agent);
+}
+for (const agent of ['Mozilla/5.0 (compatible; Claude-User/1.0; +Claude-User@anthropic.com)',
+  'Mozilla/5.0 (compatible; ChatGPT-User/1.0; +https://openai.com/bot)',
+  'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+  'facebookexternalhit/1.1', 'Mozilla/5.0 (Linux; Android 10; K) SamsungBrowser/31.0 Chrome/148.0.0.0']) {
+  const allowed = await handle(fetchFile('/dl/books/Sedaha_English.epub', {headers: {'User-Agent': agent}}),
+    aiEnv, githubSuccess);
+  assert(allowed.status === 302, 'an allowed client was refused: ' + agent);
+}
+const robots = await handle(fetchFile('/robots.txt'), environment(), githubSuccess);
+const robotsText = await robots.text();
+assert(robots.status === 200 && robotsText.includes('User-agent: ClaudeBot\n') &&
+  robotsText.includes('User-agent: GPTBot\n') && robotsText.includes('Disallow: /\n') &&
+  robotsText.includes('User-agent: *\nAllow: /') && !robotsText.includes('Claude-User'),
+  'robots.txt does not refuse the training crawlers');
+
 console.log('download route contract passed');

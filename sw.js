@@ -105,6 +105,9 @@
    4 pages, all in the reader's language, numbered questions, a note box only when asked
    for, a pop-up after page 1; answers filed privately; the Thanks tick no longer waits for
    every line; guestbook.js and gallery.js re-pinned with it. */
+/* 2026-11-29: "Printed edition: coming soon." under the finder's download offer
+   (finder.js?v=38); the About page (/about/, linked from every footer). A new URL is
+   enough, so VERSION stays. */
 var VERSION = 'arasteh-v40';
 
 /* The shell: enough to render any page offline, kept deliberately small. */
@@ -116,7 +119,7 @@ var SHELL = [
   '/assets/js/reader.js',
   '/assets/js/editions.js',
   '/assets/js/lang-mine.js?v=37',
-  '/assets/js/finder.js?v=37',
+  '/assets/js/finder.js?v=38',
   '/assets/js/lang-alias.js',
   '/assets/js/share.js',
   '/assets/js/backtotop.js',

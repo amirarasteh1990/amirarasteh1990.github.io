@@ -66,6 +66,7 @@ EXTRA = [
     ("finder.js", "Browse all languages"),
     ("finder.js", "Write to Amir"),
     ("finder.js", "Download help"),
+    ("finder.js", "Printed edition: coming soon."),
     ("finder.js", "Until it is ready, the whole book can be read in <0>{n} other languages</0>, among them"),
     ("finder.js", "The complete file may be shared freely, unchanged. Short excerpts may be quoted "
                   "if each names its source: the book\u2019s title, the author\u2019s name and "

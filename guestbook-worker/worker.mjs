@@ -43,6 +43,23 @@ const DL_PATH = /^\/dl\/([^/]+)\/([^/]+)$/;
 const DL_KEEP_SECONDS = 400 * 86400;
 const STATS_DAY = /^\d{4}-\d{2}-\d{2}$/;
 const BOT_AGENT = /bot|crawl|spider|slurp|archiv|preview|fetch|scan|monitor|curl|wget|python|httpclient|okhttp|go-http|java\/|libwww|headless|lighthouse|facebookexternalhit|whatsapp|telegram|discord|slack|embedly|validator|checker|scrap/i;
+// AI training crawlers may not download the books or paintings (author, 2026-11-30).
+// Search engines, link previews and assistants fetching a page for one person stay
+// allowed. Keep this list, ROBOTS_TXT and the site's /robots.txt in step.
+const AI_TRAINING_AGENT = /GPTBot|ClaudeBot|anthropic-ai|CCBot|meta-externalagent|FacebookBot|Bytespider|cohere-ai|cohere-training-data-crawler|AI2Bot|Diffbot|ImagesiftBot|Timpibot|PanguBot|Reflectionbot|img2dataset|Omgilibot/i;
+const ROBOTS_TXT = [
+  '# AI training crawlers are not allowed (author, 2026-11-30).',
+  '# Search engines and assistants fetching a page for a person stay allowed.',
+  ...['GPTBot', 'ClaudeBot', 'anthropic-ai', 'CCBot', 'Google-Extended', 'Applebot-Extended',
+    'meta-externalagent', 'FacebookBot', 'Bytespider', 'cohere-ai', 'cohere-training-data-crawler',
+    'AI2Bot', 'Ai2Bot-Dolma', 'Diffbot', 'ImagesiftBot', 'Timpibot', 'PanguBot', 'Reflectionbot',
+    'img2dataset', 'Omgilibot'].map(name => 'User-agent: ' + name),
+  'Disallow: /',
+  '',
+  'User-agent: *',
+  'Allow: /',
+  ''
+].join('\n');
 
 function clientKind(agent) {
   if (!agent) return 'none';
@@ -74,7 +91,7 @@ function sameSecret(given, expected) {
   return diff === 0;
 }
 
-async function recordDownload(request, env, release, file) {
+async function recordDownload(request, env, release, file, kind = '') {
   if (!env.DOWNLOADS || typeof env.DOWNLOADS.put !== 'function') return;
   const cf = request.cf || {};
   const agent = request.headers.get('User-Agent') || '';
@@ -85,7 +102,7 @@ async function recordDownload(request, env, release, file) {
     c: plain(cf.country, 4),
     o: plain(cf.asOrganization, 60),
     n: Number.isInteger(cf.asn) ? cf.asn : 0,
-    k: clientKind(agent),
+    k: kind || clientKind(agent),
     u: plain(agent, 160),
     f: referringSite(request.headers.get('Referer'))
   };
@@ -93,6 +110,11 @@ async function recordDownload(request, env, release, file) {
   const tag = Array.from(random, b => b.toString(16).padStart(2, '0')).join('');
   await env.DOWNLOADS.put('ev:' + new Date().toISOString() + ':' + tag, '',
     {metadata, expirationTtl: DL_KEEP_SECONDS});
+}
+
+// kept here, beside the recorder: the user agent is read nowhere else (check.py)
+function trainingCrawler(request) {
+  return AI_TRAINING_AGENT.test(request.headers.get('User-Agent') || '');
 }
 
 async function download(request, env, ctx, url) {
@@ -109,12 +131,17 @@ async function download(request, env, ctx, url) {
   const repo = env.GITHUB_REPO || 'amirarasteh1990.github.io';
   const target = 'https://github.com/' + encodeURIComponent(owner) + '/' +
     encodeURIComponent(repo) + '/releases/download/' + match[1] + '/' + match[2];
+  const blocked = trainingCrawler(request);
   // the redirect never waits for, or fails because of, the record
-  const record = recordDownload(request, env, match[1], match[2]).catch(error => {
+  const record = recordDownload(request, env, match[1], match[2],
+    blocked ? 'ai-blocked' : '').catch(error => {
     console.error('Download record failed', {name: error && error.name ? error.name : 'Error'});
   });
   if (ctx && typeof ctx.waitUntil === 'function') ctx.waitUntil(record);
   else await record;
+  if (blocked) {
+    return new Response('Not available to AI training crawlers.', {status: 403, headers: text});
+  }
   return new Response(null, {status: 302, headers: Object.assign({}, text,
     {'Location': target})});
 }
@@ -375,6 +402,11 @@ function configured(env) {
 
 export async function handle(request, env, githubFetch = fetch, ctx = null) {
   const url = new URL(request.url);
+  if (url.pathname === '/robots.txt' && (request.method === 'GET' || request.method === 'HEAD')) {
+    return new Response(request.method === 'HEAD' ? null : ROBOTS_TXT, {status: 200, headers: {
+      'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=86400',
+      'X-Content-Type-Options': 'nosniff'}});
+  }
   if (url.pathname.startsWith('/dl/')) return download(request, env, ctx, url);
   if (url.pathname === '/dl-stats') return downloadStats(request, env, url);
   if (request.method === 'GET' && (url.pathname === '/' || url.pathname === '/health')) {

@@ -75,8 +75,8 @@ try{s=localStorage.getItem(K)}catch(e){}u=q?q[1].toLowerCase():s;
 if(!u||!L[u]&&u!=="x-extract"){var b=String((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),c=b.split("-")[0];
 if(c==="pt")c=/-br\b/.test(b)?"pt-br":"pt";else if(c==="nb"||c==="nn")c="no";else if(c==="zh"&&/-(tw|hk|mo|hant)/.test(b))c="";u=L[c]?c:"en"}
 window.__ui=u;window.__UI_RTL=R;
-if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=1f960a44"><\/script>')}})();</script>
-<script src="/assets/js/i18n.js?v=1f960a44" defer></script>
+if(u!=="en"&&u!=="x-extract"||u==="en"&&(s==="en"||q)&&h.lang==="fa"){h.className+=" i18n-wait";document.write('<script src="/assets/i18n/'+u+'.js?v=b31a22d5"><\/script>')}})();</script>
+<script src="/assets/js/i18n.js?v=b31a22d5" defer></script>
 <script>/* Books tab -> the Opening this reader last opened (reader.js, lang-mine.js) */
 document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.getItem("sedaha-lang-url");if(!u||!/^\/sedaha\/read\/([a-z-]+\/)?$/.test(u)||location.pathname.indexOf("/sedaha/")===0)return;var a=document.querySelector('.appnav a[href="/sedaha/"]');if(a)a.href=u}catch(e){}});</script>
 <link rel="manifest" href="/manifest.webmanifest">
@@ -686,6 +686,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l45" data-id="03/0517#natur" data-note-on="change">
       <div class="reader nc-text" lang="ru" dir="ltr"><p class="nc-line" id="l45">Леопард Фарид сам с собой не может определиться. С одной стороны — смертельные трюки, с другой — кричит: ой, кровь, аж мурашки по коже.</p></div>
+      <p class="nc-note">«смертельные трюки» = безрассудные, дикие выходки (повторяющаяся шутка)</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l45">
         <label><input type="radio" name="v45" value="ok"> Верно</label>
         <label><input type="radio" name="v45" value="change"> Нужно исправить</label>
@@ -758,6 +759,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l51" data-id="04b/0160#natur" data-note-on="change">
       <div class="reader nc-text" lang="ru" dir="ltr"><p class="nc-line" id="l51">Объективно, всего лишь из-за того, что мы приехали на пару дней позже, эти тегеранские детишки, которые попали в АмирКабир только по милости локализации, ведут себя так, будто это мы поступили в университет по квоте, а не они, объективно.</p></div>
+      <p class="nc-note">«локализации» = региональная система квот на места в вузах</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l51">
         <label><input type="radio" name="v51" value="ok"> Верно</label>
         <label><input type="radio" name="v51" value="change"> Нужно исправить</label>
@@ -770,6 +772,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l52" data-id="04b/0171#natur" data-note-on="change">
       <div class="reader nc-text" lang="ru" dir="ltr"><p class="nc-line" id="l52">Слушай, не разговаривай ты с ним так вежливо, а то возомнит о себе. Столько пробных тестов к конкуру прорешали — и оказались в одной комнате с этим раритетом.</p></div>
+      <p class="nc-note">«раритетом» = чудак, странный тип (насмешливый сленг, повторяющаяся шутка)</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l52">
         <label><input type="radio" name="v52" value="ok"> Верно</label>
         <label><input type="radio" name="v52" value="change"> Нужно исправить</label>
@@ -782,6 +785,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     </div>
     <div class="nc-item" role="group" aria-labelledby="l53" data-id="04b/0175#natur" data-note-on="change">
       <div class="reader nc-text" lang="ru" dir="ltr"><p class="nc-line" id="l53">Да. Ты на этого Арасте не смотри: при всей его дурашливости на конкуре он занял семьдесят четвёртое место.</p></div>
+      <p class="nc-note">конкур: общенациональный вступительный экзамен в вузы Ирана</p>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l53">
         <label><input type="radio" name="v53" value="ok"> Верно</label>
         <label><input type="radio" name="v53" value="change"> Нужно исправить</label>
@@ -949,7 +953,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
       </p>
     </div>
     <div class="nc-item" role="group" aria-labelledby="l67" data-id="04b/0616#natur" data-note-on="change">
-      <div class="reader nc-text" lang="ru" dir="ltr"><p class="nc-line" id="l67">Ладно, Орлиный Глаз, ладно. Только не суй ты свои очки в ноутбук.</p></div>
+      <div class="reader nc-text" lang="ru" dir="ltr"><p class="nc-line" id="l67">Ладно, Орлиный Глаз, ладно. Только не утыкайся ты очками в экран.</p></div>
       <div class="nc-verdict" role="radiogroup" aria-labelledby="l67">
         <label><input type="radio" name="v67" value="ok"> Верно</label>
         <label><input type="radio" name="v67" value="change"> Нужно исправить</label>
@@ -1066,6 +1070,7 @@ document.addEventListener("DOMContentLoaded",function(){try{var u=localStorage.g
     <span class="foot-link is-tab"> &middot; <a href="/support/">Support</a></span>
     <span class="foot-link"> &middot; <a href="/license.html">License</a></span>
     <span class="foot-link"> &middot; <a href="/thanks/">Thanks</a></span>
+    <span class="foot-link"> &middot; <a href="/about/">About</a></span>
     <span class="foot-link"> &middot; <a href="https://t.me/Sounds_AmirArasteh">Telegram</a></span>
     <br>Contact: <a href="mailto:amirarasteh.art@gmail.com">amirarasteh.art@gmail.com</a>
   </div>
