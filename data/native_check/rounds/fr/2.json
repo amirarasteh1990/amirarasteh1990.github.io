@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "La mère dit que quelqu'un est devenu « si maigre, si blafard ». Dans l'histoire, cette personne consomme beaucoup d'opium, même si le livre ne le dit jamais clairement. Est-ce que « blafard » t'évoque cet air maladif, usé par la drogue ? Sinon, quel mot l'évoquerait ?",
+   "labels": [
+    "Correct",
+    "À modifier",
+    "Je ne sais pas"
+   ],
+   "note_label": "Comment le dirais-tu ?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, il a beaucoup, beaucoup changé. Il est devenu si maigre, si blafard.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Ici, le narrateur est nerveux. Chaque ligne sonne-t-elle naturelle en français ?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "Et de mes mains tremblantes, je parcourais rapidement les ghazals pour trouver, et montrer à Niloofar, un beit de Hafez dont, comme l'autre fille l'avait dit de cette peinture, plus on s'enfonce dans les profondeurs, plus on a un putain de tournis.",
-     "note": "il répète un mot cru qu'une fille a inventé à propos d'une peinture · beit = un vers de deux lignes d'un poème persan"
+     "note": "il répète un mot cru qu'une fille a inventé à propos d'une peinture · beit = un vers de deux lignes d'un poème persan · ghazal = un poème d'amour persan classique"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Mes rêves étaient sombres / Je ne voyais rien / Tu es venue / La lumière de mes rêves s'est allumée / Maintenant, tu es partie / La lumière de mes rêves clignote à présent / Je n'ai aucun espoir de ton retour / Mais si ton chemin te ramène par ici / reviens dans mes rêves / Je crois que mes rêves n'ont pas cru que tu étais partie / ils s'imaginent que tu t'es perdue et",
-     "note": "le poème simple du narrateur lui-même, pour la fille qu'il a perdue"
+     "note": "le poème simple du narrateur lui-même, pour la fille qu'il a perdue ; le poème s'arrête volontairement au milieu d'une phrase"
     },
     {
      "id": "02/0002#poem",

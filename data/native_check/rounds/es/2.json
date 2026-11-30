@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "La madre dice que alguien se ha quedado «tan delgado y tan demacrado». En la historia, esa persona consume mucho opio, aunque el libro nunca lo dice abiertamente. ¿Te sugiere «demacrado» ese aspecto enfermizo, consumido por la droga? Si no, ¿qué palabra lo haría?",
+   "labels": [
+    "Correcto",
+    "Necesita cambios",
+    "Tengo dudas"
+   ],
+   "note_label": "¿Cómo lo dirías tú?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, ha cambiado mucho, mucho. Se ha quedado tan delgado y tan demacrado.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Aquí el narrador está nervioso. ¿Suena natural cada frase en español?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "Y con las manos temblorosas pasaba deprisa los gazales, buscando un beit de Hafez que, como la pintura de la que había hablado aquella otra chica, nos diera más mareo de mierda cuanto más nos hundiéramos en su hondura",
-     "note": "repite una palabra grosera que una chica inventó sobre una pintura · beit = un verso de dos líneas de un poema persa"
+     "note": "repite una palabra grosera que una chica inventó sobre una pintura · beit = un verso de dos líneas de un poema persa · gazal = un poema de amor persa clásico"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Mis sueños eran oscuros / No podía ver nada / Viniste / La luz de mis sueños se encendió / Ahora te has ido / La luz de mis sueños ahora parpadea / No tengo esperanza de tu regreso / pero si acaso pasas cerca / vuelve otra vez a mis sueños / Creo que mis sueños no se han creído que te has ido / se imaginan que te has perdido y",
-     "note": "el poema sencillo del propio narrador, para la chica que perdió"
+     "note": "el poema sencillo del propio narrador, para la chica que perdió; se corta a propósito a mitad de frase"
     },
     {
      "id": "02/0002#poem",

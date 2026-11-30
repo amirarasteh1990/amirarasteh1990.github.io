@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "Moren siger, at en person er blevet »mager og gusten«. I historien har personen brugt meget opium, men det står aldrig direkte i bogen. Får »gusten« dig til at tænke på det syge, medtagne udseende, stofferne har givet? Hvis ikke, hvilket ord ville gøre det?",
+   "labels": [
+    "Rigtigt",
+    "Bør ændres",
+    "Usikker"
+   ],
+   "note_label": "Hvordan ville du sige det?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, han har ændret sig meget, meget. Han er blevet så mager og gusten.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Fortælleren er nervøs her. Lyder hver linje naturlig på dansk?",
@@ -58,11 +77,11 @@
     {
      "id": "04b/1320#nerv",
      "text": "Og med rystende hænder bladrede jeg hurtigt gennem ghazalerne og ledte efter det beit hos Hafez, der ligesom maleriet, sådan som den anden pige havde sagt, ville gøre en mere og mere skideforvirret, jo dybere man sank ned i det",
-     "note": "han gentager et groft ord, som en pige fandt på om et maleri · beit = et vers på to linjer i et persisk digt"
+     "note": "han gentager et groft ord, som en pige fandt på om et maleri · beit = et vers på to linjer i et persisk digt · ghazal = et klassisk persisk kærlighedsdigt"
     },
     {
      "id": "04b/1321#nerv1",
-     "text": "Ligesom det – jo mere du tænker over de her ti ord, desto mere skide-, altså, desto mere snurrer det rundt i hovedet på dig.",
+     "text": "Ligesom det – jo mere du tænker over de her ti ord, desto mere skide-, altså, desto mere forvirret bliver du.",
      "note": "han er lige ved at sige det grove ord igen, men stopper sig selv"
     },
     {
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Mine drømme var mørke / Jeg kunne intet se / Du kom / Lyset i mine drømme blev tændt / Nu er du borte / Lyset i mine drømme blinker nu / Jeg nærer intet håb om din tilbagevenden / Men hvis din vej fører dig forbi / kom ind i mine drømme igen / Jeg tror ikke, mine drømme tror på, at du er gået / de tror, du er faret vild og",
-     "note": "fortællerens eget enkle digt til pigen, han mistede"
+     "note": "fortællerens eget enkle digt til pigen, han mistede; det stopper med vilje midt i en sætning"
     },
     {
      "id": "02/0002#poem",

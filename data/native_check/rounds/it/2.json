@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "La madre dice che qualcuno è diventato «così smunto e giallastro». Nella storia questa persona fa largo uso di oppio, anche se il libro non lo dice mai apertamente. «Smunto e giallastro» ti fa pensare a quell'aspetto malaticcio, consumato dalla droga? Se no, quale parola lo farebbe?",
+   "labels": [
+    "Corretto",
+    "Da cambiare",
+    "Non so"
+   ],
+   "note_label": "Come lo diresti?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, è cambiato molto, molto. È diventato così smunto e giallastro.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Qui il narratore è nervoso. Ogni riga suona naturale in italiano?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "E con le mani tremanti sfogliavo in fretta i ghazal per trovare un beit di Hafez che, come il dipinto di cui parlava quell'altra ragazza, ci facesse venire un capogiro del cazzo sempre più forte quanto più scendevamo nelle sue profondità.",
-     "note": "ripete una parola volgare inventata da una ragazza a proposito di un dipinto · beit = un verso di due righe di una poesia persiana"
+     "note": "ripete una parola volgare inventata da una ragazza a proposito di un dipinto · beit = un verso di due righe di una poesia persiana · ghazal = una poesia d'amore persiana classica"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "I miei sogni erano bui / Non vedevo nulla / Sei venuta / La luce dei miei sogni si è accesa / Adesso sei andata / La luce dei miei sogni ora lampeggia / Non ho speranza del tuo ritorno / ma se ti capiterà di passare / vieni ancora nei miei sogni / credo che i miei sogni non credano che te ne sia andata / immaginano che ti sia persa e",
-     "note": "la semplice poesia del narratore stesso, per la ragazza che ha perso"
+     "note": "la semplice poesia del narratore stesso, per la ragazza che ha perso; si interrompe di proposito a metà frase"
     },
     {
      "id": "02/0002#poem",
@@ -257,7 +276,7 @@
     },
     {
      "id": "03/0517#word_",
-     "text": "Farid Leopardo non sa nemmeno da che parte stare. Da un lato sfodera mosse micidiali, dall'altro dice: oh, sangue, mi si accappona la pelle.",
+     "text": "Farid il Leopardo non sa nemmeno da che parte stare. Da un lato sfodera mosse micidiali, dall'altro dice: oh, sangue, mi si accappona la pelle.",
      "note": "\"mosse micidiali\" = bravate da duro"
     },
     {

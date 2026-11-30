@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "Matka hovorí, že niekto „schudol a pobledol“. V príbehu tento človek užíva veľa ópia, hoci kniha to nikde nehovorí priamo. Pripomína vám slovo „pobledol“ ten chorľavý, drogami zničený vzhľad? Ak nie, aké slovo by sa hodilo?",
+   "labels": [
+    "Správne",
+    "Treba zmeniť",
+    "Neviem isto"
+   ],
+   "note_label": "Ako by ste to povedali?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, zmenil sa veľmi, veľmi. Tak schudol a pobledol.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Rozprávač je tu nervózny. Znie každý riadok v slovenčine prirodzene?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "A trasúcimi sa rukami som prekotne listoval ghazalmi, hľadajúc ten beit od Háfeza, pri ktorom, rovnako ako pri tej maľbe, ako povedala tá druhá dievčina, čím hlbšie sa doň ponoríme, tým viac nám z neho jebe",
-     "note": "opakuje hrubé slovo, ktoré si o istej maľbe vymyslelo jedno dievča · beit = dvojveršie perzskej básne"
+     "note": "opakuje hrubé slovo, ktoré si o istej maľbe vymyslelo jedno dievča · beit = dvojveršie perzskej básne · ghazal = klasická perzská ľúbostná báseň"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Moje sny boli temné / Nič som nevidel / Prišla si / svetlo mojich snov sa rozsvietilo / teraz si preč / svetlo mojich snov bliká / nemám nádej, že sa vrátiš / ale keby ťa cesta zaviedla bližšie / príď zase do mojich snov / myslím, že moje sny neuverili, že si odišla / myslia si, že si sa stratila a",
-     "note": "rozprávačova vlastná jednoduchá báseň pre dievča, ktoré stratil"
+     "note": "rozprávačova vlastná jednoduchá báseň pre dievča, ktoré stratil; zámerne sa končí uprostred vety"
     },
     {
      "id": "02/0002#poem",
@@ -264,11 +283,6 @@
      "id": "01/0216#word_",
      "text": "Áno, náš Baba-jan je veľmi hladný po úcte.",
      "note": "\"hladný po úcte\" = veľmi túži po úcte (sarkasticky)"
-    },
-    {
-     "id": "01/0261#word_",
-     "text": "Mm-hm, zmenil sa veľmi, veľmi. Tak schudol a stmavol.",
-     "note": "\"stmavol\" = koža mu od slnka stmavla"
     },
     {
      "id": "03/0119#word_",

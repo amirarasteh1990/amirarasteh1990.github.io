@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "Modern säger att någon har blivit ”så mager och glåmig”. I berättelsen använder den personen mycket opium, men boken säger det aldrig rakt ut. Får ”glåmig” dig att tänka på det sjukliga, narkotikaslitna utseendet? Om inte, vilket ord skulle göra det?",
+   "labels": [
+    "Rätt",
+    "Behöver ändras",
+    "Osäker"
+   ],
+   "note_label": "Hur skulle du säga det?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, han har förändrats mycket, mycket. Han har blivit så mager och glåmig.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Berättaren är nervös här. Låter varje rad naturlig på svenska?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "Och med skälvande händer bläddrade jag snabbt genom ghazalerna och letade efter det beit ur Hafez som, likt målningen, som den andra flickan hade sagt, skulle göra oss mer skitförvirrade ju djupare vi sjönk ner i det",
-     "note": "han upprepar ett grovt ord som en flicka hittade på om en målning · beit = en vers på två rader i en persisk dikt"
+     "note": "han upprepar ett grovt ord som en flicka hittade på om en målning · beit = en vers på två rader i en persisk dikt · ghazal = en klassisk persisk kärleksdikt"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Mina drömmar var mörka / Jag kunde inget se / Du kom / Mina drömmars ljus tändes / Nu är du borta / Mina drömmars ljus blinkar nu / Jag närer inget hopp om din återkomst / Men om din väg för dig förbi / kom in i mina drömmar igen / Jag tror att mina drömmar inte har trott att du är borta / de tror att du har gått vilse och",
-     "note": "berättarens egen enkla dikt till flickan han förlorade"
+     "note": "berättarens egen enkla dikt till flickan han förlorade; den slutar avsiktligt mitt i en mening"
     },
     {
      "id": "02/0002#poem",
@@ -250,11 +269,6 @@
    "note_label": "Hur skulle du säga det?",
    "note_on": "change",
    "rows": [
-    {
-     "id": "01/0261#word_",
-     "text": "– Mm-hm, han har förändrats mycket, mycket. Han har blivit så mager och mörk.",
-     "note": "\"mager och mörk\" = mager och mörkare i huden av solen"
-    },
     {
      "id": "03/0278#word_",
      "text": "På ett sätt kan man säga att de erövrade universitetet. Karroubi är kärlek, på riktigt.",

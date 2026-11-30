@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "Motina sako, kad kažkas „sulyso ir išblyško“. Pasakojime šis žmogus vartoja daug opijaus, nors knygoje tai niekur nepasakyta tiesiai. Ar žodis „išblyško“ jums primena tą liguistą, narkotikų iškankintą išvaizdą? Jei ne, koks žodis tiktų?",
+   "labels": [
+    "Teisinga",
+    "Reikia pakeisti",
+    "Sunku pasakyti"
+   ],
+   "note_label": "Kaip jūs tai pasakytumėte?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, labai, labai pasikeitė. Taip sulyso ir išblyško.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Pasakotojas čia nervinasi. Ar lietuviškai kiekviena eilutė skamba natūraliai?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "Ir drebančiomis rankomis greitai greitai varčiau gazeles, ieškodamas Hafezo beito, nuo kurio – kaip, anot tos kitos merginos, nuo to paveikslo – kuo giliau į jį panyrame, tuo šūdiniau mums sukasi galva",
-     "note": "jis pakartoja grubų žodį, kurį viena mergina sugalvojo apie paveikslą · beitas = persų eilėraščio dviejų eilučių posmas"
+     "note": "jis pakartoja grubų žodį, kurį viena mergina sugalvojo apie paveikslą · beitas = persų eilėraščio dviejų eilučių posmas · gazelė = klasikinis persų meilės eilėraštis"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Mano sapnai buvo tamsūs / Nieko nemačiau / Tu atėjai / Mano sapnų lempa užsidegė / Dabar tu išėjai / Mano sapnų lempa dabar mirksi / Neturiu vilties, kad sugrįši / Bet jei tavo kelias atvestų tave netoli / vėl ateik į mano sapnus / Man rodos, mano sapnai nepatikėjo, kad išėjai / jie mano, kad pasiklydai ir",
-     "note": "paprastas paties pasakotojo eilėraštis merginai, kurią jis prarado"
+     "note": "paprastas paties pasakotojo eilėraštis merginai, kurią jis prarado; eilėraštis tyčia nutrūksta sakinio viduryje"
     },
     {
      "id": "02/0002#poem",

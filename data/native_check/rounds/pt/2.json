@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "A mãe diz que alguém ficou «tão magro e amarelado». Na história, essa pessoa consome muito ópio, embora o livro nunca o diga abertamente. A palavra «amarelado» sugere-lhe esse aspeto doentio, gasto pela droga? Se não, que palavra o sugeriria?",
+   "labels": [
+    "Correto",
+    "Precisa de alteração",
+    "Não tenho a certeza"
+   ],
+   "note_label": "Como diria isto?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, mudou muito, muito. Ficou tão magro e amarelado.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Aqui o narrador está nervoso. Cada frase soa natural em português?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "E, com as mãos a tremer, percorria rapidamente os ghazals para encontrar um beit de Hafez que, tal como a pintura, como dizia aquela outra rapariga, nos desse uma tontura do caralho cada vez maior quanto mais nos afundássemos na sua profundidade.",
-     "note": "ele repete uma palavra grosseira que uma rapariga inventou sobre uma pintura · beit = um verso de duas linhas de um poema persa"
+     "note": "ele repete uma palavra grosseira que uma rapariga inventou sobre uma pintura · beit = um verso de duas linhas de um poema persa · ghazal = um poema de amor persa clássico"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Os meus sonhos eram escuros / Não conseguia ver nada / Tu vieste / A luz dos meus sonhos acendeu-se / Agora partiste / A luz dos meus sonhos pisca agora / Não tenho esperança no teu regresso / mas se acaso passares perto / volta outra vez aos meus sonhos / Creio que os meus sonhos não acreditaram que partiste / imaginam que te perdeste e",
-     "note": "o poema simples do próprio narrador, para a rapariga que perdeu"
+     "note": "o poema simples do próprio narrador, para a rapariga que perdeu; interrompe-se de propósito a meio da frase"
     },
     {
      "id": "02/0002#poem",

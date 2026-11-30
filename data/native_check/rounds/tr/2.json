@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "Anne, birinin “zayıflamış ve sararıp solmuş” olduğunu söylüyor. Hikâyede bu kişi çok miktarda afyon kullanıyor, ama kitap bunu hiçbir yerde açıkça söylemiyor. “Sararıp solmuş” sözü size uyuşturucunun yıprattığı o hastalıklı görünümü düşündürüyor mu? Düşündürmüyorsa hangi kelime düşündürür?",
+   "labels": [
+    "Doğru",
+    "Değişmeli",
+    "Emin değilim"
+   ],
+   "note_label": "Siz nasıl söylerdiniz?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, çok çok değişmiş. Çok zayıflamış ve sararıp solmuş.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Anlatıcı burada gergin. Her satır Türkçede doğal geliyor mu?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "Ve titreyen ellerle hızlı hızlı gazellere bakıyordum ki o öteki kızın deyişiyle, tıpkı o resim gibi, derinliğine ne kadar dalarsak o kadar beynimizin sikildiği Hafız'dan bir beit bulup Niloofar'a göstereyim.",
-     "note": "bir kızın bir resim için uydurduğu kaba bir sözü tekrarlıyor · beit = bir Fars şiirinin iki mısralık birimi"
+     "note": "bir kızın bir resim için uydurduğu kaba bir sözü tekrarlıyor · beit = bir Fars şiirinin iki mısralık birimi · gazel = klasik bir Fars aşk şiiri"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Rüyalarım karanlıktı / Hiçbir şey göremiyordum / Sen geldin / Rüyalarımın lambası yandı / Şimdi gittin / Rüyalarımın lambası şimdi göz kırpıyor / Dönüşünün umudunu taşımıyorum / Ama yolun düşerse / yine rüyalarıma gel / Sanırım rüyalarım gittiğine inanmamışlar / kaybolduğunu sanıyorlar ve",
-     "note": "anlatıcının kaybettiği kıza yazdığı kendi sade şiiri"
+     "note": "anlatıcının kaybettiği kıza yazdığı kendi sade şiiri; şiir bilerek cümlenin ortasında kesiliyor"
     },
     {
      "id": "02/0002#poem",

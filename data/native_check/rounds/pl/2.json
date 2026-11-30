@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "Matka mówi, że ktoś „wychudł i zmizerniał”. W tej historii ta osoba bierze dużo opium, choć książka nigdy nie mówi tego wprost. Czy słowo „zmizerniał” przywodzi Ci na myśl ten chorobliwy, wyniszczony narkotykami wygląd? Jeśli nie, jakie słowo by to oddało?",
+   "labels": [
+    "Dobrze",
+    "Do zmiany",
+    "Trudno powiedzieć"
+   ],
+   "note_label": "Jak to ująć po Twojemu?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, bardzo, bardzo się zmienił. Tak wychudł i zmizerniał.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Narrator jest tu zdenerwowany. Czy każdy fragment brzmi naturalnie po polsku?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "Drżącymi rękami przeglądałem szybko ghazale, żeby znaleźć bejt Hafeza, który — podobnie jak tamten obraz, o którym mówiła tamta druga dziewczyna — przyprawiałby nas o coraz większego pierdolca, im głębiej byśmy się w niego zanurzali.",
-     "note": "powtarza wulgarne słowo, które jakaś dziewczyna wymyśliła o pewnym obrazie · bejt = dwuwersowa strofa perskiego wiersza"
+     "note": "powtarza wulgarne słowo, które jakaś dziewczyna wymyśliła o pewnym obrazie · bejt = dwuwersowa strofa perskiego wiersza · ghazal = klasyczny perski wiersz miłosny"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Moje sny były ciemne / Nic nie widziałem / Przyszłaś / Światło moich snów zapaliło się / Teraz cię nie ma / Światło moich snów teraz miga / Nie mam nadziei, że wrócisz / Lecz jeśli droga przywiedzie cię blisko / przyjdź znów do moich snów / Zdaje mi się, że moje sny nie uwierzyły, że odeszłaś / Wyobrażają sobie, że zaginęłaś, i",
-     "note": "prosty wiersz samego narratora dla dziewczyny, którą stracił"
+     "note": "prosty wiersz samego narratora dla dziewczyny, którą stracił; wiersz celowo urywa się w pół zdania"
     },
     {
      "id": "02/0002#poem",

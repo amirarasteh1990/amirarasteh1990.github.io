@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "Die Mutter sagt, jemand sei „so dünn und fahl“ geworden. In der Geschichte nimmt diese Person viel Opium, auch wenn das Buch es nie ausspricht. Lässt „fahl“ dich an dieses kränkliche, von Drogen gezeichnete Aussehen denken? Wenn nicht, welches Wort würde das tun?",
+   "labels": [
+    "Stimmt",
+    "Änderung nötig",
+    "Nicht sicher"
+   ],
+   "note_label": "Wie würdest du es sagen?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, er hat sich sehr, sehr verändert. Er ist so dünn und fahl geworden.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Der Erzähler ist hier nervös. Klingt jede Zeile in deiner Sprache natürlich?",
@@ -58,7 +77,7 @@
     {
      "id": "04b/1320#nerv",
      "text": "Und mit zitternden Händen blätterte ich hektisch durch die Ghaselen, auf der Suche nach dem Beit von Hafez, bei dem ebenso wie bei dem Gemälde – wie jenes andere Mädchen gesagt hatte – der Mindfuck umso größer wird, je tiefer man darin versinkt",
-     "note": "er wiederholt ein derbes Wort, das ein Mädchen für ein Gemälde benutzt hat · Beit = ein zweizeiliger Vers eines persischen Gedichts"
+     "note": "er wiederholt ein derbes Wort, das ein Mädchen für ein Gemälde benutzt hat · Beit = ein zweizeiliger Vers eines persischen Gedichts · Ghasel = ein klassisches persisches Liebesgedicht"
     },
     {
      "id": "04b/1321#nerv1",
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Meine Träume waren dunkel / Ich konnte nichts sehen / Du kamst / Das Licht meiner Träume ging an / Nun bist du fort / Das Licht meiner Träume blinkt jetzt / Ich hege keine Hoffnung auf deine Rückkehr / Doch wenn dein Weg dich in die Nähe führt / komm wieder in meine Träume / Ich glaube, meine Träume haben nicht geglaubt, dass du gegangen bist / Sie denken, du hast dich verlaufen, und",
-     "note": "das eigene schlichte Gedicht des Erzählers an das Mädchen, das er verloren hat"
+     "note": "das eigene schlichte Gedicht des Erzählers an das Mädchen, das er verloren hat; es bricht absichtlich mitten im Satz ab"
     },
     {
      "id": "02/0002#poem",
@@ -250,11 +269,6 @@
    "note_label": "Wie würdest du es sagen?",
    "note_on": "change",
    "rows": [
-    {
-     "id": "01/0261#word_",
-     "text": "– Mm-hm, er hat sich sehr, sehr verändert. Er ist so dünn und braun geworden.",
-     "note": "\"braun geworden\" = von der Sonne dunkler gewordene Haut"
-    },
     {
      "id": "03/0118#word_",
      "text": "– Was für ein Feger.",

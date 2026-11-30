@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "Māte saka, ka kāds ir kļuvis „tik tievs un bāls”. Stāstā šis cilvēks lieto daudz opija, lai gan grāmatā tas nekur nav pateikts tieši. Vai vārds „bāls” jums liek iztēloties šo slimīgo, narkotiku novārdzināto izskatu? Ja ne, kurš vārds to darītu?",
+   "labels": [
+    "Pareizi",
+    "Jāmaina",
+    "Grūti pateikt"
+   ],
+   "note_label": "Kā jūs to teiktu?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, viņš ir ļoti, ļoti mainījies. Viņš ir kļuvis tik tievs un bāls.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "Stāstītājs šeit ir nervozs. Vai latviski katra rinda skan dabiski?",
@@ -58,11 +77,11 @@
     {
      "id": "04b/1320#nerv",
      "text": "Un ar trīcošām rokām es strauji šķirstīju gazalus, lai atrastu to Hafez beitu, kurā, tāpat kā tajā gleznā, kā teica tā otra meitene, jo dziļāk ienirstam, jo lielāks mums galvā sūdu juceklis",
-     "note": "viņš atkārto rupju vārdu, ko kāda meitene izdomāja par kādu gleznu · beits = persiešu dzejoļa divrindu pants"
+     "note": "viņš atkārto rupju vārdu, ko kāda meitene izdomāja par kādu gleznu · beits = persiešu dzejoļa divrindu pants · gazals = klasisks persiešu mīlas dzejolis"
     },
     {
      "id": "04b/1321#nerv1",
-     "text": "Tāpat — jo vairāk tu domā par šiem desmit vārdiem, jo lielāks tev sū... tas ir, jo vairāk reibst galva.",
+     "text": "Tāpat — jo vairāk tu domā par šiem desmit vārdiem, jo lielāks tev sū... tas ir, jo lielāks juceklis galvā.",
      "note": "viņš gandrīz atkal pasaka rupjo vārdu, bet apstājas"
     },
     {
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "Mani sapņi bija tumši / Es neko neredzēju / Tu atnāci / Manu sapņu gaisma ieslēdzās / Tagad tevis vairs nav / Manu sapņu gaisma tagad mirkšķina / Man nav cerības uz tavu atgriešanos / Bet, ja tavs ceļš tevi atvedīs tuvumā / nāc atkal manos sapņos / Man šķiet, mani sapņi nav noticējuši, ka tu esi aizgājusi / viņi domā, ka tu esi pazudusi un",
-     "note": "paša stāstītāja vienkāršais dzejolis meitenei, kuru viņš zaudēja"
+     "note": "paša stāstītāja vienkāršais dzejolis meitenei, kuru viņš zaudēja; tas tīši beidzas pusteikumā"
     },
     {
      "id": "02/0002#poem",

@@ -44,6 +44,25 @@
  "page": 2,
  "groups": [
   {
+   "key": "sallow",
+   "title": null,
+   "q": "The mother says someone has become 'thin and sallow'. In the story, this person has been using a lot of opium, though the book never says so outright. Does 'sallow' suggest that sickly, drug-worn look to you? If not, which word would?",
+   "labels": [
+    "Correct",
+    "Needs change",
+    "Not sure"
+   ],
+   "note_label": "How would you say it?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "01/0261#sallow",
+     "text": "Mm-hm, he's changed so, so much. He's grown so thin and sallow.",
+     "note": null
+    }
+   ]
+  },
+  {
    "key": "nervous",
    "title": null,
    "q": "The narrator is nervous here. Does each line sound natural in your language?",
@@ -57,12 +76,12 @@
    "rows": [
     {
      "id": "04b/1320#nerv",
-     "text": "With trembling hands I flipped frantically through the ghazals, searching for the Hafez beit that, like the painting, as that other girl had said, would make us more shit-dizzy the deeper we sank into it.",
-     "note": "he repeats a crude word a girl made up about a painting · beit = a two-line verse of a Persian poem"
+     "text": "With trembling hands I flipped frantically through the ghazals, searching for the Hafez beit that, like the painting, as that other girl had said, would leave us more mindfucked the deeper we sank into it.",
+     "note": "he repeats a crude word a girl made up about a painting · beit = a two-line verse of a Persian poem · ghazal = a classical Persian love poem"
     },
     {
      "id": "04b/1321#nerv1",
-     "text": "Like that: the more you think about these ten words, the more sh— I mean, the dizzier you get.",
+     "text": "Like that: the more you think about these ten words, the more mindf— I mean, the more mind-boggled you get.",
      "note": "he almost says the crude word again, then stops"
     },
     {
@@ -184,7 +203,7 @@
     {
      "id": "04b/1387#poem",
      "text": "My dreams were dark / I could see nothing / You came / The light of my dreams turned on / Now you are gone / The light of my dreams now blinks / I hold no hope of your return / But if your path should bring you near / come into my dreams one more time / I don't think my dreams believe you're gone / they think you are lost and",
-     "note": "the narrator's own simple poem to the girl he lost"
+     "note": "the narrator's own simple poem to the girl he lost; it breaks off mid-sentence on purpose"
     },
     {
      "id": "02/0002#poem",
@@ -332,8 +351,8 @@
     },
     {
      "id": "04b/0228#word_",
-     "text": "A year or two ago I heard from Eagle Eye News that that dandy had gone to Australia too, sort of chasing the girl you both loved.",
-     "note": "\"that dandy\" = vain show-off, a dandy (mocking)"
+     "text": "A year or two ago I heard from Eagle Eye News that that pretty boy had gone to Australia too, sort of chasing the girl you both loved.",
+     "note": "\"that pretty boy\" = vain show-off, a dandy (mocking)"
     },
     {
      "id": "04b/0270#word_",
