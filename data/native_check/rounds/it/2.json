@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Due voci del glossario in fondo al libro, riscritte con parole semplici. Si leggono in modo chiaro e naturale?",
+   "labels": [
+    "Corretto",
+    "Da cambiare",
+    "Non so"
+   ],
+   "note_label": "Come lo diresti?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdowsi e lo Shahnameh (فردوسی / شاهنامه) — Ferdowsi (ca. 940–1020) scrisse lo Shahnameh (Libro dei Re), l'epopea nazionale persiana: le antiche leggende e la storia dell'Iran prima dell'islam. Lo scrisse in persiano con pochissime parole arabe, in un'epoca in cui l'arabo era la lingua dei dotti, e gli iraniani gli riconoscono il merito di aver tenuto in vita la loro lingua.",
+     "note": "«Libro dei Re» è l'altro nome del poema. In italiano lo si chiama di solito così?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — una delle figure predilette di Hafez: uno spirito libero della taverna, che ride dei falsi devoti ed è spesso più saggio di loro. La gente perbene lo chiama furfante; Hafez lo dice di sé con orgoglio. Compare nell'esempio di Hafez qui sotto.",
+     "note": "«Furfante» è la parola giusta qui?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poesia",
    "q": "Queste sono poesie e versi: la poesia del narratore stesso e versi di poeti persiani classici (Kharaghani, Hafez, Attar). Ognuno si legge come poesia in italiano?",

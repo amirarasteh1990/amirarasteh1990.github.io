@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "To oppslag fra ordlisten bakerst i boken, nå skrevet med enkle ord. Leses de klart og naturlig?",
+   "labels": [
+    "Riktig",
+    "Bør endres",
+    "Usikker"
+   ],
+   "note_label": "Hvordan ville du sagt det?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdowsi og Shahnameh (فردوسی / شاهنامه) — Ferdowsi (ca. 940–1020) skrev Shahnameh (Kongenes bok), det persiske nasjonaleposet: Irans gamle sagn og historie fra før islam. Han skrev det på persisk med svært få arabiske ord, på en tid da arabisk var de lærdes språk, og iranerne gir ham æren for at språket deres holdt seg i live.",
+     "note": "«Kongenes bok» er eposets andre navn. Kalles det vanligvis det på norsk?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — en av Hafez' yndlingsskikkelser: en fri sjel fra tavernaen som ler av fromme hyklere og ofte er klokere enn dem. Respektable folk kaller ham en skurk; Hafez bruker stolt ordet om seg selv. Han dukker opp i Hafez-eksemplet nedenfor.",
+     "note": "Er «skurk» riktig ord her?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poesi",
    "q": "Dette er dikt og verselinjer: fortellerens eget dikt og linjer av klassiske persiske diktere (Kharaqani, Hafez, Attar). Leses hver av dem som poesi på norsk?",

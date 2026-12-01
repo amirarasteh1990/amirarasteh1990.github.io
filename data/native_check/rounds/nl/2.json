@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Twee items uit de woordenlijst achter in het boek, nu in eenvoudige woorden. Lezen ze helder en natuurlijk?",
+   "labels": [
+    "Klopt",
+    "Moet anders",
+    "Niet zeker"
+   ],
+   "note_label": "Hoe zou jij het zeggen?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdowsi en de Shahnameh (فردوسی / شاهنامه) — Ferdowsi (ca. 940–1020) schreef de Shahnameh (Boek der Koningen), het Perzische nationale epos: de oude legenden en geschiedenis van Iran van vóór de islam. Hij schreef het in het Perzisch met heel weinig Arabische woorden, in een tijd waarin Arabisch de taal van de geleerden was, en Iraniërs zien hem als degene die hun taal in leven heeft gehouden.",
+     "note": "‘Boek der Koningen’ is de andere naam van het epos. Heet het in het Nederlands meestal zo?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — een van Hafez’ lievelingsfiguren: een vrije geest uit de kroeg, die lacht om vrome huichelaars en vaak wijzer is dan zij. Fatsoenlijke mensen noemen hem een schelm; Hafez noemt zichzelf er met trots een. Hij komt voor in het Hafez-voorbeeld hieronder.",
+     "note": "Is ‘schelm’ hier het juiste woord?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poëzie",
    "q": "Dit zijn gedichten en dichtregels: het eigen gedicht van de verteller en regels van klassieke Perzische dichters (Kharaqani, Hafez, Attar). Leest elk ervan als poëzie in jouw taal?",

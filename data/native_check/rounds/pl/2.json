@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Dwa hasła ze słowniczka na końcu książki, napisane teraz prostszymi słowami. Czy czyta się je jasno i naturalnie?",
+   "labels": [
+    "Dobrze",
+    "Do zmiany",
+    "Trudno powiedzieć"
+   ],
+   "note_label": "Jak to ująć po Twojemu?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdousi i Szahname (فردوسی / شاهنامه) — Ferdousi (ok. 940–1020) napisał Szahname (Księga królów), perski epos narodowy o dawnych legendach i historii Iranu sprzed islamu. Pisał po persku, używając bardzo niewielu słów arabskich, w czasach, gdy językiem uczonych był arabski, i Irańczycy uważają, że to dzięki niemu ich język przetrwał.",
+     "note": "„Księga królów” to druga nazwa eposu. Czy po polsku zwykle się go tak nazywa?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — jedna z ulubionych postaci Hafeza: wolny duch z tawerny, który śmieje się z pobożnych obłudników i często jest od nich mądrzejszy. Porządni ludzie nazywają go łotrem; Hafez z dumą nazywa tak samego siebie. Występuje w przykładzie z Hafeza poniżej.",
+     "note": "Czy „łotr” to tu właściwe słowo?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poezja",
    "q": "To wiersze i wersy poezji: własny wiersz narratora oraz wersy klasycznych poetów perskich (Charakaniego, Hafeza, Attara). Czy każdy z nich brzmi po polsku jak poezja?",

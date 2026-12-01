@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "To opslag fra glossaret bagest i bogen, nu skrevet med enkle ord. Lyder de klart og naturligt?",
+   "labels": [
+    "Rigtigt",
+    "Bør ændres",
+    "Usikker"
+   ],
+   "note_label": "Hvordan ville du sige det?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdowsi og Shahnameh (فردوسی / شاهنامه) — Ferdowsi (ca. 940–1020) skrev Shahnameh (Kongernes bog), det persiske nationalepos: Irans gamle sagn og historie fra før islam. Han skrev det på persisk med meget få arabiske ord, på en tid hvor arabisk var de lærdes sprog, og iranerne regner ham for den, der holdt deres sprog i live.",
+     "note": "»Kongernes bog« er eposets andet navn. Kaldes det normalt sådan på dansk?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — en af Hafez' yndlingsskikkelser: en fri sjæl fra værtshuset, der ler ad fromme hyklere og ofte er klogere end dem. Respektable folk kalder ham en slyngel; Hafez bruger stolt ordet om sig selv. Han optræder i Hafez-eksemplet nedenfor.",
+     "note": "Er »slyngel« det rigtige ord her?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poesi",
    "q": "Dette er digte og verselinjer: fortællerens eget digt og linjer af klassiske persiske digtere (Kharaghani, Hafez, Attar). Læses hver af dem som poesi på dansk?",

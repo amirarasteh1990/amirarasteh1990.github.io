@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Kitabın sonundaki sözlükten iki madde, daha sade sözcüklerle yeniden yazıldı. Açık ve doğal okunuyorlar mı?",
+   "labels": [
+    "Doğru",
+    "Değişmeli",
+    "Emin değilim"
+   ],
+   "note_label": "Siz nasıl söylerdiniz?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Firdevsi ve Şehname (فردوسی / شاهنامه) — Firdevsi (yak. 940–1020), İran'ın İslam öncesi eski efsanelerini ve tarihini anlatan Fars ulusal destanı Şehname'yi (Şahlar Kitabı) yazdı. Eseri, Arapçanın bilim dili olduğu bir dönemde çok az Arapça kelimeyle Farsça yazdı. İranlılara göre dillerini yaşatan odur.",
+     "note": "“Şahlar Kitabı” destanın öteki adı. Türkçede genellikle böyle mi anılıyor?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — Hafız'ın en sevdiği figürlerden biri: riyakâr sofulara gülen ve çoğu zaman onlardan daha bilge olan, meyhanenin özgür ruhlu adamı. Saygın insanlar ona serseri der; Hafız ise kendine gururla bu adı verir. Aşağıdaki Hafız örneğinde geçer.",
+     "note": "Burada “serseri” doğru kelime mi?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Şiir",
    "q": "Bunlar şiirler ve şiir dizeleri: anlatıcının kendi şiiri ve klasik Fars şairlerinden (Harakani, Hafız, Attar) dizeler. Her biri Türkçede şiir gibi okunuyor mu?",

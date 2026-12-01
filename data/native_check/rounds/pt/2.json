@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Duas entradas do glossário no fim do livro, reescritas em palavras simples. Leem-se de forma clara e natural?",
+   "labels": [
+    "Correto",
+    "Precisa de alteração",
+    "Não tenho a certeza"
+   ],
+   "note_label": "Como diria isto?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdowsi e o Shahnameh (فردوسی / شاهنامه) — Ferdowsi (c. 940–1020) escreveu o Shahnameh (Livro dos Reis), a epopeia nacional persa: as antigas lendas e a história do Irão antes do islão. Escreveu-o em persa com muito poucas palavras árabes, numa altura em que o árabe era a língua do saber, e os iranianos atribuem-lhe o mérito de ter mantido viva a sua língua.",
+     "note": "«Livro dos Reis» é o outro nome da epopeia. É assim que costuma ser chamada em português?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — uma das figuras preferidas de Hafez: um espírito livre da taverna, que se ri dos beatos hipócritas e é muitas vezes mais sábio do que eles. As pessoas respeitáveis chamam-lhe patife; Hafez chama-se a si próprio patife, com orgulho. Surge no exemplo de Hafez abaixo.",
+     "note": "«Patife» é a palavra certa aqui?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poesia",
    "q": "São poemas e versos: o poema do próprio narrador e versos de poetas persas clássicos (Kharaghani, Hafez, Attar). Cada um lê-se como poesia em português?",

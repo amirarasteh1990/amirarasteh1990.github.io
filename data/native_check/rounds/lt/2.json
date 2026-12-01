@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Du straipsniai iš žodynėlio knygos gale, perrašyti paprastais žodžiais. Ar jie skamba aiškiai ir natūraliai?",
+   "labels": [
+    "Teisinga",
+    "Reikia pakeisti",
+    "Sunku pasakyti"
+   ],
+   "note_label": "Kaip jūs tai pasakytumėte?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdousi ir Šachnamė (فردوسی / شاهنامه) — Ferdousi (apie 940–1020) parašė Šachnamę (Karalių knyga), persų nacionalinį epą apie senąsias ikislaminio Irano legendas ir istoriją. Jis rašė persiškai, vartodamas labai mažai arabiškų žodžių, tuo metu, kai mokslo kalba buvo arabų, ir iraniečiai mano, kad būtent jis išsaugojo gyvą jų kalbą.",
+     "note": "„Karalių knyga“ – kitas epo pavadinimas. Ar lietuviškai jis paprastai taip vadinamas?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — viena mėgstamiausių Hafezo figūrų: laisvos dvasios smuklės lankytojas, kuris juokiasi iš pamaldžių veidmainių ir dažnai būna už juos išmintingesnis. Padorūs žmonės jį vadina nenaudėliu; Hafezas taip su pasididžiavimu vadina pats save. Jis pasirodo toliau pateiktame Hafezo pavyzdyje.",
+     "note": "Ar „nenaudėlis“ čia tinkamas žodis?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poezija",
    "q": "Tai eilėraščiai ir poezijos eilutės: paties pasakotojo eilėraštis ir klasikinių persų poetų (Charakanio, Hafezo, Ataro) eilutės. Ar lietuviškai kiekvienas iš jų skamba kaip poezija?",

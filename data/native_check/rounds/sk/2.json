@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Dve heslá zo slovníčka na konci knihy, prepísané jednoduchými slovami. Čítajú sa jasne a prirodzene?",
+   "labels": [
+    "Správne",
+    "Treba zmeniť",
+    "Neviem isto"
+   ],
+   "note_label": "Ako by ste to povedali?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdowsi a Šáhnáme (فردوسی / شاهنامه) — Ferdowsi (asi 940–1020) napísal Šáhnáme (Kniha kráľov), perzský národný epos o starých legendách a dejinách Iránu pred islamom. Písal ho po perzsky s veľmi malým počtom arabských slov v čase, keď bola jazykom učencov arabčina, a Iránci veria, že práve on udržal ich jazyk pri živote.",
+     "note": "„Kniha kráľov“ je druhý názov eposu. Nazýva sa tak po slovensky zvyčajne?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — jedna z Háfezových najobľúbenejších postáv: slobodný duch z krčmy, ktorý sa smeje zbožným pokrytcom a často je múdrejší ako oni. Počestní ľudia ho volajú darebákom; Háfez tak s hrdosťou volá sám seba. Objavuje sa v ukážke z Háfeza nižšie.",
+     "note": "Je „darebák“ tu to správne slovo?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poézia",
    "q": "Toto sú básne a verše: rozprávačova vlastná báseň a verše klasických perzských básnikov (Charaqání, Háfez, Atár). Znie každá ukážka v slovenčine ako poézia?",

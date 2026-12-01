@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Zwei Einträge aus dem Glossar am Ende des Buches, jetzt in einfachen Worten. Lesen sie sich klar und natürlich?",
+   "labels": [
+    "Stimmt",
+    "Änderung nötig",
+    "Nicht sicher"
+   ],
+   "note_label": "Wie würdest du es sagen?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdowsi und das Shahnameh (فردوسی / شاهنامه) — Ferdowsi (ca. 940–1020) schrieb das Shahnameh (Königsbuch), das persische Nationalepos: die alten Sagen und die Geschichte Irans vor dem Islam. Er schrieb es auf Persisch und mit sehr wenigen arabischen Wörtern, zu einer Zeit, als Arabisch die Sprache der Gelehrten war, und für die Iraner ist er der Mann, der ihre Sprache am Leben erhalten hat.",
+     "note": "„Königsbuch“ ist der andere Name des Epos. Nennt man es auf Deutsch üblicherweise so?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — eine von Hafez' Lieblingsfiguren: ein Freigeist aus der Schenke, der über fromme Heuchler lacht und oft klüger ist als sie. Ehrbare Leute nennen ihn einen Schurken; Hafez nennt sich voller Stolz selbst einen. Er kommt im Hafez-Beispiel weiter unten vor.",
+     "note": "Ist „Schurke“ hier das richtige Wort?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Dichtung",
    "q": "Das sind Gedichte und Verszeilen: das eigene Gedicht des Erzählers und Zeilen klassischer persischer Dichter (Charaqani, Hafez, Attar). Liest sich jede davon in deiner Sprache als Dichtung?",

@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Två uppslag ur ordlistan längst bak i boken, nu skrivna med enkla ord. Läses de klart och naturligt?",
+   "labels": [
+    "Rätt",
+    "Behöver ändras",
+    "Osäker"
+   ],
+   "note_label": "Hur skulle du säga det?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdowsi och Shahnameh (فردوسی / شاهنامه) — Ferdowsi (ca 940–1020) skrev Shahnameh (Kungarnas bok), det persiska nationaleposet: Irans gamla sägner och historia från tiden före islam. Han skrev det på persiska med mycket få arabiska ord, i en tid då arabiska var de lärdes språk, och iranierna ser honom som den som höll deras språk vid liv.",
+     "note": "”Kungarnas bok” är eposets andra namn. Kallas det oftast så på svenska?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — en av Hafez älsklingsgestalter: en fri själ från tavernan som skrattar åt fromma hycklare och ofta är klokare än de. Respektabla människor kallar honom en skurk; Hafez använder stolt ordet om sig själv. Han förekommer i Hafezexemplet nedan.",
+     "note": "Är ”skurk” rätt ord här?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poesi",
    "q": "Det här är dikter och diktrader: berättarens egen dikt och rader av klassiska persiska poeter (Kharaqani, Hafez, Attar). Låter var och en som poesi på svenska?",

@@ -189,6 +189,30 @@
    ]
   },
   {
+   "key": "gloss",
+   "title": null,
+   "q": "Two entries from the glossary at the back of the book, rewritten in plain words. Do they read clearly and naturally?",
+   "labels": [
+    "Correct",
+    "Needs change",
+    "Not sure"
+   ],
+   "note_label": "How would you say it?",
+   "note_on": "change",
+   "rows": [
+    {
+     "id": "Glossary/0092#ferdowsi",
+     "text": "Ferdowsi and the Shahnameh (فردوسی / شاهنامه) — Ferdowsi (c. 940–1020) wrote the Shahnameh (Book of Kings), the Persian national epic: the old legends and history of Iran before Islam. He wrote it in Persian with very few Arabic words, at a time when Arabic was the language of learning, and Iranians credit him with keeping their language alive.",
+     "note": "'Book of Kings' is the epic's other name. Is that what it is usually called in English?"
+    },
+    {
+     "id": "Glossary/0092#rend",
+     "text": "Rend (رند) — one of Hafez's favorite figures: a free spirit of the tavern who laughs at pious hypocrites and is often wiser than they are. Respectable people call him a scoundrel; Hafez calls himself one with pride. He appears in the Hafez example below.",
+     "note": "Is 'scoundrel' the right word here?"
+    }
+   ]
+  },
+  {
    "key": "poetry",
    "title": "Poetry",
    "q": "These are poems and lines of poetry: the narrator's own poem and lines by classical Persian poets (Kharaghani, Hafez, Attar). Does each one read as poetry in your language?",
