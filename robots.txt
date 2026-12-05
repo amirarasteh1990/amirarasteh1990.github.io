@@ -1,6 +1,15 @@
-# AI training crawlers are not allowed (author, 2026-11-30).
+# AI training (author, 2026-12-05): training crawlers may read the Persian and English
+# pages only (home, about, the book page, the English and Persian Opening pages, the
+# first-edition page and the license). Closed to them: the AI-translated editions, the
+# paintings, every image (/assets/) and the full books (the download links go through
+# the Worker, which refuses these crawlers and has its own robots.txt).
+# Image-dataset crawlers stay fully blocked.
 # Search engines and assistants fetching a page for a person stay allowed.
-# Keep in step with AI_TRAINING_AGENT and ROBOTS_TXT in guestbook-worker/worker.mjs.
+# Keep the agent list in step with AI_TRAINING_AGENT and ROBOTS_TXT in guestbook-worker/worker.mjs.
+User-agent: ImagesiftBot
+User-agent: img2dataset
+Disallow: /
+
 User-agent: GPTBot
 User-agent: ClaudeBot
 User-agent: anthropic-ai
@@ -15,12 +24,20 @@ User-agent: cohere-training-data-crawler
 User-agent: AI2Bot
 User-agent: Ai2Bot-Dolma
 User-agent: Diffbot
-User-agent: ImagesiftBot
 User-agent: Timpibot
 User-agent: PanguBot
 User-agent: Reflectionbot
-User-agent: img2dataset
 User-agent: Omgilibot
+Allow: /$
+Allow: /index.html$
+Allow: /about/
+Allow: /sedaha/$
+Allow: /sedaha/index.html$
+Allow: /sedaha/read/$
+Allow: /sedaha/read/index.html$
+Allow: /sedaha/read/fa/
+Allow: /editions/first-edition/
+Allow: /license.html$
 Disallow: /
 
 User-agent: *
