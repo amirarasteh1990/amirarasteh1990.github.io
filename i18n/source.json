@@ -90,6 +90,16 @@
    "pages": 429,
    "example": "404.html"
   },
+  "Instagram": {
+   "where": "a",
+   "pages": 429,
+   "example": "404.html"
+  },
+  "Follow new paintings on <0>Instagram</0>.": {
+   "where": "p.muted-note",
+   "pages": 3,
+   "example": "paintings/index.html"
+  },
   "Contact:": {
    "where": "div.container",
    "pages": 429,

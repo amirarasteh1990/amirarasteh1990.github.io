@@ -125,6 +125,7 @@ def alias_fa() -> dict:
         html.unescape(w["copyright"]): "\u00a9 2026 Amir Arasteh",
         w["license"]: "License",
         w["telegram"]: "Telegram",
+        w["instagram"]: "Instagram",
         w["contact"]: "Contact:",
         w["logo"]: "Arasteh, home",
         w["skip"]: "Skip to content",

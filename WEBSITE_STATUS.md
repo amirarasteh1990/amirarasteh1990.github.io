@@ -546,9 +546,13 @@ Exact check, preview, commit, deployment, and release workflows live in
   "Card wording" above).
 - **Never edit** `assets/img/logo-lockup.png` or the cover image. The logo is the author's full
   painting and is used whole (never cropped or redrawn).
-- Announcements (new editions AND new paintings) go to the Telegram channel:
-  <https://t.me/Sounds_AmirArasteh>. It is linked from the home secondary links and full-page footers;
+- Announcements are split (author 2026-12-07): **book news** (new editions, downloads) goes to the
+  Telegram channel <https://t.me/Sounds_AmirArasteh>; **paintings** (finished work, progress) go to
+  Instagram. Telegram is linked from the home secondary links and full-page footers;
   keep new pages' footers consistent.
+- The paintings' Instagram account <https://www.instagram.com/arasteh.art/> (2026-12-07) sits
+  after Telegram in every footer (`sync_footers.py` LINKS; label per language in
+  `i18n/instagram_2026-12-07.json`, Persian shell word in `sync_appnav.SHELL`).
 
 ## Analytics
 

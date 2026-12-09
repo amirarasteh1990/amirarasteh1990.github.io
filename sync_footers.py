@@ -52,6 +52,8 @@ LINKS = [
     ("thanks",    "/thanks/",      "Thanks"),
     ("about",     "/about/",       "About"),
     ("telegram",  "https://t.me/Sounds_AmirArasteh", "Telegram"),
+    # the paintings' own account (author 2026-12-07)
+    ("instagram", "https://www.instagram.com/arasteh.art/", "Instagram"),
 ]
 
 # The painting is a CSS background, not an <img>, so that the dark variant follows
