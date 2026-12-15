@@ -776,9 +776,9 @@ def paintings() -> None:
     report("and the galleries' CSS is shared, not inlined per page",
            not inlined, ", ".join(inlined))
 
-    # The galleries hang in rows (author 2026-11-16), each painting as wide as its
-    # --ar says. A stale or missing ratio does not break the page; it quietly makes
-    # one painting the wrong width and its whole row the wrong height.
+    # The galleries hang in same-size tiles (author 2026-12-15), each painting sized
+    # inside its tile by --ar. A stale or missing ratio does not break the page; it
+    # quietly lets a tall painting run into its name.
     def aspect(w: int, h: int) -> str:    # sync_gallery.aspect, without needing Pillow
         return f"{w / h:.4f}"
     off, hung = [], 0
@@ -790,7 +790,7 @@ def paintings() -> None:
             wh = re.search(r'<img[^>]*\swidth="(\d+)" height="(\d+)"', shot)
             if not ar or not wh or ar.group(1) != aspect(int(wh.group(1)), int(wh.group(2))):
                 off.append(f"{g}: {re.search(r'href=.([^ ]+). ', shot).group(1)}")
-    report(f"every painting states its own shape for the rows ({hung} paintings)",
+    report(f"every painting states its own shape for the tiles ({hung} paintings)",
            hung > 0 and not off, off[0] if off else "")
 
 

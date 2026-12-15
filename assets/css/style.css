@@ -1138,30 +1138,27 @@ button.btn{font-family:inherit;line-height:1.6;cursor:pointer}
    collection tiles above: individual paintings keep their own proportions, are
    never cropped to a common shape. A gallery is for looking at; the index above
    is only for choosing.
-   Rows, not columns (author 2026-11-16): the paintings hang in series order, row by
-   row, from where the page's text starts -- the left on these pages, the right on
-   a right-to-left one -- and in the same order at every width. column-count read
-   down the first column before the second, so the order scrambled, and changed
-   with the window. Each painting is as wide as its own shape: --ar, its width over
-   its height, is stated on each .shot (sync_gallery.py writes it; check.py holds
-   it to the img's width and height), so the paintings in a row grow in proportion
-   and end at one height, uncropped. The ::after takes the last row's spare room,
-   so a short last row keeps its size instead of swelling across the page. On a
-   phone a row holds one painting, or two narrow ones. */
-.gallery{--row-h:230px;display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
-/* grow is --ar x 100, not --ar: grow factors that add up to less than 1 share out
-   only that fraction of the spare room, so a portrait alone on a phone's row (0.74)
-   stopped short of the edge. x100 keeps the proportions and always fills the row. */
-.gallery::after{content:"";flex:100000 1 0}
-.gallery .shot{position:relative;display:block;flex-grow:calc(var(--ar,1) * 100);flex-shrink:1;
-  flex-basis:calc(var(--ar,1) * var(--row-h));
-  min-width:0;align-self:flex-start;border-radius:8px;
-  overflow:hidden;box-shadow:var(--shadow);transition:transform .15s ease;background:var(--line)}
-.gallery .shot:hover{transform:translateY(-2px)}
-.gallery img{width:100%;height:auto;display:block}
-.shot-label{position:absolute;inset-inline-start:8px;bottom:8px;padding:4px 8px;border-radius:4px;
-  background:rgba(24,21,18,.78);color:#fff;font-size:.72rem;line-height:1.3;
-  box-shadow:0 2px 8px rgba(0,0,0,.25)}
+   Same-size tiles (author 2026-12-15; rows of unequal tiles before that): every
+   painting sits whole on a 4:5 tile a little lighter than the page, as in the
+   author's Instagram posts, with its name under it and not on it. Series order,
+   row by row, from where the page's text starts, at every width; a phone shows one
+   tile per row. --ar, the painting's width over its height, is stated on each .shot
+   (sync_gallery.py writes it; check.py holds it to the img's width and height). It
+   sizes the img to the painting's own edge, so the thin shadow outlines the painting
+   and a white sky does not run into the tile. Nothing is cropped or stretched. */
+.gallery{--tile:#fffdf8;display:grid;gap:16px;margin-top:16px;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+/* 13% at the foot is the name's strip. What is left is 112% of the tile's width, so a
+   painting as tall as the tile is wide (--ar x 100%) still clears the strip. */
+.gallery .shot{position:relative;display:grid;place-items:center;min-width:0;
+  aspect-ratio:4/5;padding-bottom:13%;border-radius:8px;overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .15s ease;background:var(--tile)}
+.gallery .shot:hover{transform:translateY(-2px);text-decoration:none}
+.gallery picture{display:contents}
+.gallery img{width:min(86%,calc(var(--ar,1) * 100%));height:auto;display:block;
+  border-radius:2px;box-shadow:0 1px 4px rgba(0,0,0,.22)}
+.shot-label{position:absolute;inset-inline:8px;bottom:10px;text-align:center;
+  color:var(--muted);font-size:.82rem;line-height:1.3}
 .gallery-dialog{width:100vw;max-width:none;height:100vh;max-height:none;margin:0;padding:0;
   border:0;background:transparent;overflow:hidden}
 .gallery-dialog::backdrop{background:rgba(20,18,15,.94)}
@@ -1196,7 +1193,6 @@ button.btn{font-family:inherit;line-height:1.6;cursor:pointer}
   background:rgba(20,18,15,.5);padding:6px 13px;border-radius:999px;
   font-variant-numeric:tabular-nums}
 @media(max-width:480px){
-  .gallery{--row-h:200px}
   .lightbox-shell{padding:72px 8px 68px}
   .lb-figure img{max-width:96vw;max-height:calc(100vh - 180px)}
   .lb-prev,.lb-next{top:auto;bottom:12px;transform:none}
@@ -1208,6 +1204,7 @@ button.btn{font-family:inherit;line-height:1.6;cursor:pointer}
     --paper:#221d17; --line:#3a332a; --accent:#d99b6d; --accent-ink:#1c1712;
     --shadow:0 1px 3px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.5);
   }
+  .gallery{--tile:var(--surface)}
   /* darken the cover-painting scrim so translucent panels stay legible */
   body.home{background-image:linear-gradient(rgba(15,12,9,.62),rgba(15,12,9,.62)),url(/assets/img/cover.jpg)}
   body.book{background-image:linear-gradient(rgba(15,12,9,.6),rgba(15,12,9,.6)),url(/assets/img/cover.jpg)}

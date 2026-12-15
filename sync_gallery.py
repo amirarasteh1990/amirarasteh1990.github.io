@@ -735,9 +735,9 @@ def _write_gallery_markup(gallery: dict, check: bool) -> bool:
         # fourth on, nobody is looking yet and the browser can take its time.
         priority = (' fetchpriority="high"' if position == 0
                     else ' loading="lazy"' if position >= 3 else "")
-        # --ar is the painting's own width over height: the gallery hangs in rows, each
-        # painting as wide as its shape asks for, so a row shares one height and nothing
-        # is cropped (style.css, .gallery). check.py holds it to the width and height.
+        # --ar is the painting's own width over height: every tile is the same size, and
+        # --ar sizes the painting inside it to its own edge, so nothing is cropped
+        # (style.css, .gallery). check.py holds it to the width and height.
         # data-download: the badged 3000 px copy on the `paintings` release, which the
         # lightbox offers (gallery.js); check.py holds it to make_painting_downloads.py
         download = download_url(gallery, address(words["caption"], words["slug"]))
@@ -780,7 +780,7 @@ def _write_gallery_markup(gallery: dict, check: bool) -> bool:
 
 
 def aspect(width: int, height: int) -> str:
-    """A painting's width over its height, as the gallery rows read it (--ar)."""
+    """A painting's width over its height, as the gallery tiles read it (--ar)."""
     return f"{width / height:.4f}"
 
 

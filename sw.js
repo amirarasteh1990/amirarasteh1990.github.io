@@ -108,6 +108,9 @@
 /* 2026-11-29: "Printed edition: coming soon." under the finder's download offer
    (finder.js?v=38); the About page (/about/, linked from every footer). A new URL is
    enough, so VERSION stays. */
+/* 2026-12-15: the galleries hang in same-size tiles. The stylesheet keeps its ?v=35
+   (the pages did not change with it); this edit alone makes a returning browser
+   install the worker again and fetch the SHELL, the new stylesheet included. */
 var VERSION = 'arasteh-v40';
 
 /* The shell: enough to render any page offline, kept deliberately small. */

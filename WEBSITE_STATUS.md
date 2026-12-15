@@ -27,7 +27,7 @@ Static HTML/CSS/JS, with no framework or deployment build step.
 | `sedaha/read/index.html` (+ `fa/`, `da/`) | In-browser samples: the book's Opening in English / Persian / Danish, each linked from that edition's "Opening" button and cross-linked (text synced) |
 | `editions/first-edition/index.html` | Frozen registered first-edition (2026) archival page + ISBNs |
 | `paintings/index.html` | Collection chooser: Sedaha, The World Through Boteh-Jegheh, and the forthcoming A Yarn-Laden Truck |
-| `paintings/sounds/index.html`, `paintings/boteh-jegheh/index.html` | Galleries hung in rows, in series order (each `.shot` states `--ar`, its width over height), with captioned dialogs, previous/next controls, keyboard navigation, and stable painting fragments |
+| `paintings/sounds/index.html`, `paintings/boteh-jegheh/index.html` | Galleries of same-size tiles, in series order (each `.shot` states `--ar`, its width over height), with captioned dialogs, previous/next controls, keyboard navigation, and stable painting fragments |
 | `comments/index.html` | Native guestbook: account-free public comment form, multilingual archive, and book-page visual language |
 | `support/index.html` | Donation links; the Hamibash card carries one Persian line for readers in Iran |
 | `license.html` | License (book = author's custom terms: free complete unchanged electronic sharing, all other rights reserved, NO CC claim per 2026-07-16 book decision; paintings = All Rights Reserved) |
@@ -361,8 +361,9 @@ Versions for this change: style v30, sw v35, finder/lang-mine/guestbook/native-c
   The brand stays «صداها» / "Sedaha (Sounds)" as before; file sizes stay "EPUB · 4.6 MB".
 - **Vazirmatn preload** only on Arabic-script pages: `sync_head.ARABIC_SCRIPT` (same list
   as the `:lang()` font rule), read from each page's `<html lang>`.
-- **Galleries hang in rows** (`.gallery` is a wrapping flex row; grow and basis come from
-  `--ar`), in series order at every width, right to left on an RTL page (the lightbox keys
+- **Galleries hang in same-size 4:5 tiles** (author 2026-12-15; before that in rows of
+  unequal tiles): `.gallery` is a grid, the tile colour is `--tile`, the name sits under
+  the painting, and `--ar` sizes the painting inside its tile; in series order at every width, right to left on an RTL page (the lightbox keys
   and swipe follow). `sync_gallery.py` writes `--ar` on managed galleries; on the
   hand-captioned Sounds page it is in the markup, and check.py holds every `--ar` to its
   img's width and height.
