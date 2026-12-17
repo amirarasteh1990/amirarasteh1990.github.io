@@ -2,8 +2,92 @@
  "lang": "glk",
  "slug": "glk",
  "dir": "rtl",
- "version": "2026-11-25.o1",
+ "version": "2026-12-17.n1",
  "items": [
+  {
+   "id": "04b/0138#n1",
+   "where": "04b/0138",
+   "text": "من فقط گریه دَبوکودم.",
+   "q": "'گریه دَبوکودم' should mean 'I kept crying'. Is 'دَبوکودم' right? If not, what would you say?"
+  },
+  {
+   "id": "03/0034#n1",
+   "where": "03/0034",
+   "text": "جا بالای تخت پایین پرید.",
+   "q": "'جا بالای تخت' should mean 'from the top bunk'. Should 'جا' (from) come after the noun instead?"
+  },
+  {
+   "id": "04b/0324#n1",
+   "where": "04b/0324",
+   "text": "و من میئن جوابش زمزمه بوکودم:",
+   "q": "'میئن جوابش' should mean 'in answer to it'. Should 'میئن' (in) come after the noun instead?"
+  },
+  {
+   "id": "04b/1351#n1",
+   "where": "04b/1351",
+   "text": "– همه‌ته ایتا روزی باید بریم.",
+   "q": "'همه‌ته' should mean 'everyone'. Is it right, or would you say another word?"
+  },
+  {
+   "id": "04a/0075#n1",
+   "where": "04a/0075",
+   "text": "باز دَبوشیم. نیمه‌ی راه ایتا خونه بو. دیوارش خوشگل بو. قاسم گب دَزه:",
+   "q": "'گب دَزه' should mean 'he used to say'. Is it right, or would you say something else?"
+  },
+  {
+   "id": "04b/0344#n1",
+   "where": "04b/0344",
+   "text": "صورت ریکا سرخ دَشه و هومن خنده.",
+   "q": "'سرخ دَشه' should mean 'turns red'. Is 'دَشه' right for 'becomes'?"
+  },
+  {
+   "id": "04b/0577#n1",
+   "where": "04b/0577",
+   "text": "– درم دنبال عینکم دَگردم، کص‌کش.",
+   "q": "'درم ... دَگردم' should mean 'I am looking for'. Is it right to use both 'درم' and 'دَ‑'?"
+  },
+  {
+   "id": "01/0104#n1",
+   "where": "01/0104",
+   "text": "– اگه نیشوسته بوی، الان متنیستی جا اینجی کار کنی؟",
+   "q": "'نیشوسته بوی' should mean 'you had not gone'. Is that clear, or does it look like 'had sat'?"
+  },
+  {
+   "id": "03/0583#n1",
+   "where": "03/0583",
+   "text": "– عقاب‌چوم، همه‌ته جا فرید پلنگ فرار دَکنن، بیدین تو چی ای کی فرید پلنگ ره فراری دَدی.",
+   "q": "'تو چی ای' should mean 'what are you'. Is 'ای' right for 'you are'?"
+  },
+  {
+   "id": "04b/0792#n1",
+   "where": "04b/0792",
+   "text": "– پ ن پ، اون پیرمرده کی روی اون ایکی نیمکت نشسته.",
+   "q": "'اون ایکی' should mean 'that other one'. Is 'ایکی' right?"
+  },
+  {
+   "id": "04a/0104#n1",
+   "where": "04a/0104",
+   "text": "– ریکا حسین آقا چی خوشتیپ بوسته.",
+   "q": "'ریکا حسین آقا' should mean 'Hossein Agha's son'. Is 'ریکا' used in Gilaki? If not, what would you say?"
+  },
+  {
+   "id": "06/0025#n1",
+   "where": "06/0025",
+   "text": "– امیر، مامان چند روز پیش بوشو عروسی کیجا سکینه خانم، دوستش. هر چی بوگفتیم نرو گوش نَبوکود.",
+   "q": "'کیجا' should mean 'daughter' here. Is it used in Gilaki? If not, what would you say?"
+  },
+  {
+   "id": "04b/0548#n1",
+   "where": "04b/0548",
+   "text": "– تو بوگو دوتا روز. نمره‌ی میان‌ترم مدارهای الکتریکیم خیلی بد شده، ناراحتم، دَدونم چی بخونم.",
+   "q": "'دوتا روز' should mean 'two days'. Should it be 'دو روز', without 'تا'?"
+  },
+  {
+   "id": "03/0447#n1",
+   "where": "03/0447",
+   "text": "هنوز دره تندتند عکسان ره نشانم دهه.",
+   "q": "'عکسان' should mean 'photos'. Is the plural with '‑ان' right?"
+  },
   {
    "id": "03/0430#5",
    "where": "03/0430",
@@ -38,7 +122,7 @@
   {
    "id": "01/0203#4",
    "where": "01/0203",
-   "text": "بی‌بی خدا بیامرز ایجور موقعان مگفت گویم زوون سوزد، نگویم مغز استخوان سوزد.",
+   "text": "بی‌بی خدا بیامرز ایجور موقعان مگفت «گویم زوون سوزد، نگویم مغز استخوان سوزد.»",
    "q": "Maman hesitates before criticising her husband. An old Persian proverb kept word for word: can you guess its meaning?",
    "kind": "saying"
   },
@@ -52,7 +136,7 @@
   {
    "id": "01/0138#1",
    "where": "01/0138",
-   "text": "مگفت دره می دیل مپوسه.",
+   "text": "مگفت «دره می دیل مپوسه.»",
    "q": "Maman quotes a lonely friend who has nothing to do all day. A Persian saying kept word for word: can you guess its meaning?",
    "kind": "saying"
   },
@@ -102,8 +186,8 @@
   {
    "id": "03/0361#4",
    "where": "03/0361",
-   "text": "بی‌آنکه بیده باشم، جا جولوی می چومان گذشت کی محبوبه پرده‌ی جولوی در حیاط ره ران بوکود و در ره بست.",
-   "q": "Is it clear that 'ران بوکود' means Mahboubeh let go of the curtain?",
+   "text": "بی‌آنکه بیده باشم، جا جولوی می چومان گذشت کی محبوبه پرده‌ی جولوی در حیاط ره رها بوکود و در ره بست.",
+   "q": "Is it clear that 'رها بوکود' means Mahboubeh let go of the curtain?",
    "before": [
     "جواب محبوبه خیلی ضعیف بامو:",
     "– باشه."

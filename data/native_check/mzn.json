@@ -2,8 +2,92 @@
  "lang": "mzn",
  "slug": "mzn",
  "dir": "rtl",
- "version": "2026-11-25.o1",
+ "version": "2026-12-17.n1",
  "items": [
+  {
+   "id": "04a/0130#n1",
+   "where": "04a/0130",
+   "text": "– بریم دله دریا زخم‌های پات زودی خِش دَشَن.",
+   "q": "'دله دریا' should mean 'into the sea'. Should 'دله' come after the noun instead, as 'دریای دله'?"
+  },
+  {
+   "id": "03/0034#n1",
+   "where": "03/0034",
+   "text": "جه بالای تخت پایین پرید.",
+   "q": "'جه بالای تخت' should mean 'from the top bunk'. Should 'جه' (from) come after the noun instead?"
+  },
+  {
+   "id": "04b/1199#n1",
+   "where": "04b/1199",
+   "text": "– ایول، منم درمه بورمه راست هاکِنمه و با همشون رفیق دَشم.",
+   "q": "'راست هاکِنمه' should mean 'I will make one'. Is 'راست هاکِردن' right for 'to make', or is it 'درست هاکِردن'?"
+  },
+  {
+   "id": "01/0049#n1",
+   "where": "01/0049",
+   "text": "کتاب ره ورق دَبَزو و صفحه‌هایش ره با چِش و مژه‌هایش جارو هاکِردیه.",
+   "q": "'ورق دَبَزو' should mean 'was leafing through'. Is 'دَبَزو' right? If not, what would you say?"
+  },
+  {
+   "id": "03/0546#n1",
+   "where": "03/0546",
+   "text": "بی‌کلام نگاهش هاکِردِمهی.",
+   "q": "'نگاهش هاکِردِمهی' should mean 'I was looking at her'. Is this form right? If not, what would you say?"
+  },
+  {
+   "id": "04b/1145#n1",
+   "where": "04b/1145",
+   "text": "جمله‌اش ره تمام نهاکِرد و اینتا جور ادامه هادا:",
+   "q": "'تمام نهاکِرد' should mean 'did not finish'. Is 'نهاکِرد' the right negative form?"
+  },
+  {
+   "id": "03/0520#n1",
+   "where": "03/0520",
+   "text": "مدتی صدایِ هیچ‌کسی نَبمو.",
+   "q": "'نَبمو' should mean 'was not coming' (no voice was heard). Is this form right?"
+  },
+  {
+   "id": "01/0074#n1",
+   "where": "01/0074",
+   "text": "صدای امید دره اِنه:",
+   "q": "'صدای امید دره اِنه' should mean 'Omid's voice is heard'. Is 'دره اِنه' right for 'is coming'?"
+  },
+  {
+   "id": "04b/0951#n1",
+   "where": "04b/0951",
+   "text": "– رفیقِ پسرعموی اوستا کارِ دامادِامای که پولدارترینِ تهرانَه، گُفتَه بی‌یه.",
+   "q": "'دامادِامای' should mean 'our brother-in-law'. Is '‑امای' right for 'our', or would you say 'اَمه داماد'?"
+  },
+  {
+   "id": "04b/0901#n1",
+   "where": "04b/0901",
+   "text": "کسی چیزی نبگوت. دوباره وِنَه شه ادامه هادا:",
+   "q": "'وِنَه شه' should mean 'he himself'. Is 'وِنَه' needed here, or is 'شه' enough?"
+  },
+  {
+   "id": "04b/0481#n1",
+   "where": "04b/0481",
+   "text": "میثم همان‌طور ساکت بموند و حرفی نَبَزو.",
+   "q": "'ساکت بموند' should mean 'stayed silent'. Is 'بموند' right?"
+  },
+  {
+   "id": "04b/0789#n1",
+   "where": "04b/0789",
+   "text": "چندتا لحظه مکث هاکِرد.",
+   "q": "'چندتا لحظه' should mean 'a few moments'. Should it be 'چند لحظه', without 'تا'?"
+  },
+  {
+   "id": "03/0469#n1",
+   "where": "03/0469",
+   "text": "– اگه اتّا روژ فقیر بشیم، شِما حاضرید سختی‌ها ره تحمل کنید؟",
+   "q": "'روژ' should mean 'day'. Is it right in Mazanderani, or should it be 'روز'?"
+  },
+  {
+   "id": "03/0431#n1",
+   "where": "03/0431",
+   "text": "هومن دهانش ره گرد هاکِرد و دماغش ره تا دَتوانست خورد و چروک هاکِرد.",
+   "q": "'خورد' should mean 'small' here. Is that clear, or does it look like 'ate'?"
+  },
   {
    "id": "06/0188#5",
    "where": "06/0188",
@@ -28,7 +112,7 @@
   {
    "id": "01/0203#4",
    "where": "01/0203",
-   "text": "بی‌بی خدا بیامُرز ایجور موقِع‌ها مُگُفت گویَم زبون سوزَد، نگویَم مغزِ استخوان سوزَد.",
+   "text": "بی‌بی خدا بیامُرز ایجور موقِع‌ها مُگُفت «گویَم زبون سوزَد، نگویَم مغزِ استخوان سوزَد».",
    "q": "Maman hesitates before criticising her husband. An old Persian proverb kept word for word: can you guess its meaning?",
    "kind": "saying"
   },
@@ -42,7 +126,7 @@
   {
    "id": "01/0138#1",
    "where": "01/0138",
-   "text": "مُگُفت دَرَه دِلُم مُپوسَه.",
+   "text": "مُگُفت «دَرَه دِلُم مُپوسَه».",
    "q": "Maman quotes a lonely friend who has nothing to do all day. A Persian saying kept word for word: can you guess its meaning?",
    "kind": "saying"
   },
@@ -56,11 +140,11 @@
   {
    "id": "04b/0690#4",
    "where": "04b/0690",
-   "text": "بعضی وقت‌ها با شه فکر هاکِنمه جه میونِ هزار تا اتفاق، دَتونست تنون یکیش اتفاق نیافته تا اتّا چیزی پیش نیاد.",
+   "text": "بعضی وقت‌ها با شه فکر هاکِنمه جه میونِ هزار تا اتفاق، دَتونست تنها یکیش اتفاق نیافته تا اتّا چیزی پیش نیاد.",
    "q": "Hooman says one missing event would have prevented the tragedy. Is that clear?",
    "before": [
     "آخرین لبخندِ فرید جلوی چشمانم شکل گیره و بوی خونی که دله مغزم دَپیچد تصویرش ره پس زنه. صدای هومن راهش ره جه میانه‌ی لبخند و خون باز هاکِنَه و واردِ گوشم وونه.",
-    "– همه‌ی کارهاش انتحاری بی‌یه، اونتا بشر. هیچیش مثلِ آدمیزاد نبی‌اتّا. هِییی چه دونمه. هنوز هم خله وقت‌ها ذهنم مشغولش وونه."
+    "– همه‌ی کارهاش انتحاری بی‌یه، اونتا بشر. هیچیش مثلِ آدمیزاد نبی‌یه. هِییی چه دونمه. هنوز هم خله وقت‌ها ذهنم مشغولش وونه."
    ]
   },
   {

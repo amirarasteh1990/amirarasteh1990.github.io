@@ -2,8 +2,20 @@
  "lang": "cnr",
  "slug": "me",
  "dir": "ltr",
- "version": "2026-11-25.o1",
+ "version": "2026-12-17.n1",
  "items": [
+  {
+   "id": "03/0246#n1",
+   "where": "03/0246",
+   "text": "Ne mislim da je ni na povratku gledala cvjetne lejice.",
+   "q": "'Lejice' should mean 'flower beds'. Is it right in Montenegrin, or would you say 'lijehe'?"
+  },
+  {
+   "id": "04b/1207#n1",
+   "where": "04b/1207",
+   "text": "Mjesec je sijao.",
+   "q": "'Sijao' should mean 'was shining'. Is this form right in Montenegrin?"
+  },
   {
    "id": "04b/1263#5",
    "where": "04b/1263",
@@ -41,7 +53,7 @@
   {
    "id": "01/0203#3",
    "where": "01/0203",
-   "text": "Bibi, neka joj je laka zemlja, govorila je u takvim trenucima: ako to kažem, jezik me peče; ako ne kažem, kosti mi gore.",
+   "text": "Bibi, neka joj je laka zemlja, govorila je u takvim trenucima: „Ako to kažem, jezik me peče; ako ne kažem, kosti mi gore.“",
    "q": "Maman hesitates before criticising her husband. An old Persian proverb kept word for word: can you guess its meaning?",
    "kind": "saying"
   },
@@ -55,7 +67,7 @@
   {
    "id": "01/0138#1",
    "where": "01/0138",
-   "text": "Rekla je, srce mi trune.",
+   "text": "Rekla je: „Srce mi trune.“",
    "q": "Maman quotes a lonely friend who has nothing to do all day. A Persian saying kept word for word: can you guess its meaning?",
    "kind": "saying"
   },
