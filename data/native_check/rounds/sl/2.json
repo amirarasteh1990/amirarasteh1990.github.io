@@ -59,16 +59,16 @@
    "ctx": 4,
    "kind": "joke",
    "before": [
-    "– Stari tu Stari?",
+    "– Pir tu pir? Torej od starešine do starešine?",
     "Hooman je rekel:",
-    "– Pošljite salavat. Starešina Krčme je končno nekaj rekel.",
+    "– Hvala bogu. Starešina Krčme je končno nekaj rekel.",
     "Farid je rekel:"
    ]
   },
   {
    "id": "01/0069#8",
    "where": "01/0069",
-   "text": "Naj krožim okoli tebe, jigaram. Vedno se smej.",
+   "text": "Naj krožim okoli tebe, jigaram. Bravo. Vedno se smej.",
    "q": "Maman tells her son she would circle around him again and again, an old loving phrase. Does this line sound tender?",
    "ctx": 1,
    "kind": "known",
@@ -86,18 +86,18 @@
   {
    "id": "01/0184#14",
    "where": "01/0184",
-   "text": "To uho je postalo gluho tudi – udaril me je in ga pustil gluhega.",
+   "text": "Tudi na to uho sem gluha, ker me je udaril po njem.",
    "q": "Maman says he also hit her on this ear and left her deaf in it. Does this sound natural?",
    "ctx": 1,
    "kind": "maman",
    "before": [
-    "– Ženske? Rada bi. Kdor ga hoče, ga vzame zase. Damo še nekaj zraven."
+    "– Ženske? Ko bi le! Kdor ga hoče, naj ga vzame zase. Damo še nekaj zraven."
    ]
   },
   {
    "id": "04b/1396#2",
    "where": "04b/1396",
-   "text": "zdi se mi, da moje sanje niso verjele, da si odšla",
+   "text": "Zdi se mi, da moje sanje niso verjele, da si odšla",
    "q": "The last line of his poem to the girl he lost. Does it read as poetry?",
    "ctx": 2,
    "kind": "poetry",
@@ -114,7 +114,7 @@
    "ctx": 1,
    "kind": "crude",
    "before": [
-    "– Stari je Krčmar. Ne more si pomagati. Tako mu je tovarna nastavljena."
+    "– Stari je Krčmar. Ne more si pomagati. Tako je tovarniško nastavljen."
    ]
   },
   {
@@ -131,7 +131,7 @@
   {
    "id": "Opening/0007#1",
    "where": "Opening/0007",
-   "text": "S te strani odmotavam besede, ti pa jih z one strani zbiraš.",
+   "text": "S te strani odmotavam nit besed, ti pa jo z druge strani pobiraš.",
    "q": "Does this sentence read naturally?",
    "before": [
     "Uvod",

@@ -7,7 +7,7 @@
   {
    "id": "03/0640#8",
    "where": "03/0640",
-   "text": "Pfff, kur te. Postal si izseljeni, zdaj se ti za nas ne mudi. Ti s tujci zazrt samozaničevalec.",
+   "text": "Pfff, hudič te vzemi. Postal si izseljenec, zdaj ti dol visi za nas. Ti v tujce zazrti samozaničevalec.",
    "q": "An old friend teases Amir for moving abroad, calling him a foreigner-worshiping sellout. Does this sound like real teasing slang?",
    "ctx": 1,
    "kind": "crude",
@@ -18,7 +18,7 @@
   {
    "id": "04a/0064#4",
    "where": "04a/0064",
-   "text": "Leva stran je nevarna. Tista rdeča vrata so hiša enega zelo jeznega starca. Še bolj jezen kot Baba.",
+   "text": "Leva stran je nevarna. Za tistimi rdečimi vrati živi zelo jezen starec. Še bolj jezen kot Baba.",
    "q": "A boy warns his little brothers about a scary neighbor. Does it sound like a child talking?",
    "ctx": 1,
    "kind": "child",
@@ -51,7 +51,7 @@
   {
    "id": "04a/0052#8",
    "where": "04a/0052",
-   "text": "Tretja faza je ena ulica. Ulica je res dolga.",
+   "text": "Tretja faza je eno križišče. Križišče pomeni zelo daleč.",
    "q": "A boy explains a big word with a child's logic. Does it sound like a child talking?",
    "ctx": 1,
    "kind": "child",
@@ -91,13 +91,13 @@
    "ctx": 1,
    "kind": "dialogue",
    "before": [
-    "Šel sem in se ustavil pod platano na drugi strani pločnika ulice Valiasr ter čakal, da se Niloofar loči od drugih, da bi stopil naprej in ji iz obraza v obraz povedal, da jo ljubim."
+    "Šel sem in se ustavil pod platano na drugi strani pločnika ulice Valiasr ter čakal, da se Niloofar loči od drugih, da bi stopil naprej in ji iz oči v oči povedal, da jo ljubim."
    ]
   },
   {
    "id": "03/0290#7",
    "where": "03/0290",
-   "text": "Je Arasteh prirejena oblika od araasteh, urejenega?",
+   "text": "Je Arasteh prirejena oblika besede araasteh, urejenega?",
    "q": "The guard puns: Arasteh is Persian araasteh (neat), one letter trimmed. Would Slovenian readers get it? If not, what word could carry it?",
    "ctx": 2,
    "kind": "joke",
@@ -110,7 +110,7 @@
    "id": "04b/0591#10",
    "where": "04b/0591",
    "text": "Pir tu pir? Torej od starešine do starešine?",
-   "q": "Amir mishears the computer term 'pir tu pir' as 'Stari tu Stari', his own nickname. Would Slovenian readers get it? If not, what word could?",
+   "q": "Amir hears 'peer to peer' as 'pir tu pir': pir is Persian for elder, his nickname's root. Would Slovenian readers get it?",
    "ctx": 3,
    "kind": "joke",
    "before": [
@@ -133,12 +133,12 @@
   {
    "id": "01/0184#13",
    "where": "01/0184",
-   "text": "Ženske? Rada bi. Kdor ga hoče, ga vzame zase. Damo še nekaj zraven.",
+   "text": "Ženske? Ko bi le! Kdor ga hoče, naj ga vzame zase. Damo še nekaj zraven.",
    "q": "Maman says she wishes he had chased women: any woman can have him, with something extra thrown in. Does this read clearly?",
    "ctx": 1,
    "kind": "maman",
    "before": [
-    "– Mislim, da ni tekal za drugimi ženskami."
+    "– Pravim, da ni tekal za drugimi ženskami."
    ]
   },
   {
@@ -160,13 +160,13 @@
    "ctx": 1,
    "kind": "joke",
    "before": [
-    "– To je. To poslušaj. Ti, za božjo voljo, poslušaj. »Tisto vino, ki je tam, je resnica ne prispodoba.« Tudi to je isto. Kakor tista slika, ki jo je kazala tvoja pr-pr-prijateljica."
+    "– To je. To poslušaj. Za-za božjo voljo, poslušaj. »Tisto vino, ki je tam, je resnica ne prispodoba.« Tudi to je isto. Kakor tista slika, ki jo je kazala tvoja pr-pr-prijateljica."
    ]
   },
   {
    "id": "01/0132#4",
    "where": "01/0132",
-   "text": "Potakni nos v vsak košček. Stari so vedno govorili: »Pokukaj v vsako zakotno kamrico.«",
+   "text": "Vtakni nos v vsak kotiček. Stari so vedno govorili: »Pokukaj v vsako zakotno kamrico.«",
    "q": "Maman urges her son to explore and quotes an old saying. Does it sound like a folk saying she would use?",
    "ctx": 1,
    "kind": "known",

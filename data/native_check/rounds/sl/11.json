@@ -40,7 +40,7 @@
   {
    "id": "03/0264#6",
    "where": "03/0264",
-   "text": "Kaj hočeš, Eskandar? Kaj te je?",
+   "text": "Kaj hočeš, Eskandar? Kaj za vraga ti je?",
    "q": "Hooman snaps at an annoying roommate: what the hell is wrong with you? Does this sound as rude as a young man would be?",
    "ctx": 1,
    "kind": "crude",
@@ -56,7 +56,7 @@
    "ctx": 1,
    "kind": "crude",
    "before": [
-    "– Orlov Pogled, ne vznemirjaj se toliko, mleko ti bo presahnilo. Ali bo Obama ali oni drugi, kaj to vpliva na tebe in mene?"
+    "– Orlov Pogled, ne vznemirjaj se toliko, mleko ti bo presahnilo. Naj bo Obama ali oni drugi, kaj to spremeni zate in zame?"
    ]
   },
   {
@@ -78,7 +78,7 @@
    "ctx": 1,
    "kind": "crude",
    "before": [
-    "– Prednjačenje Univerze AmirKabir v študentskih gibanjih je z ničemer primerljivo. Tudi če na Sharifu obstaja zbor tako imenovanih elit, iz katerih doslej ni prišla niti ena sama revolucionarna teorija."
+    "– Prednjačenje Univerze AmirKabir v študentskih gibanjih ni primerljivo z ničimer. Naj ima Sharif svoj zbor tako imenovanih elit, a iz njih doslej ni prišla niti ena sama revolucionarna teorija."
    ]
   },
   {
@@ -100,7 +100,7 @@
    "ctx": 1,
    "kind": "child",
    "before": [
-    "Vedno sem ubogal Maman. Ubogal sem tudi Ghassema. Govoril je:"
+    "Vedno ubogam Maman. Ubogal sem tudi Ghassema. Govoril je:"
    ]
   },
   {
@@ -111,13 +111,13 @@
    "ctx": 1,
    "kind": "child",
    "before": [
-    "Vedno sem pobral palico od drevesa tam. Vlekel sem jo po steni. Dajala je zvok motorja. Ghassem in Omid sta šla naprej. Jaz sem bil daleč zadaj. Ghassem me ni karal. Enkrat je rekel:"
+    "Vedno sem pobral palico od drevesa tam. Vlekel sem jo po steni. Brnela je kot motor. Ghassem in Omid sta šla naprej. Jaz sem bil daleč zadaj. Ghassem me ni karal. Enkrat je rekel:"
    ]
   },
   {
    "id": "04b/0744#12",
    "where": "04b/0744",
-   "text": "Zaobljubila sem se, da bom, če mu bo bolje, peš romala v Mašhad.",
+   "text": "Zaobljubila sem se, da bom, če mu bo bolje, peš romala v Mashhad.",
    "q": "Maman made a religious vow to walk to the shrine city if her son recovers. Does this line read correctly?",
    "ctx": 1,
    "kind": "maman",
@@ -128,7 +128,7 @@
   {
    "id": "04b/0353#3",
    "where": "04b/0353",
-   "text": "Muho in tisto drugo bedno zablodelo nadlogo.",
+   "text": "Muha in tista druga bedna zablodela nadloga.",
    "q": "Hooman recalls the two odd roommates they got: Fly and another deluded pest. Does this read correctly and naturally?",
    "ctx": 1,
    "kind": "crude",
@@ -150,7 +150,7 @@
   {
    "id": "03/0398#9",
    "where": "03/0398",
-   "text": "Jebenec. Objektivno, dolar bo kmalu 1500 tomanov, ti pa se ubaduješ s tistim nesrečnežem?",
+   "text": "Jebenec. Objektivno, dolar bo kmalu 1500 tomanov, ti pa se ukvarjaš s tistim nesrečnežem?",
    "q": "Sajad, who says 'Objektivno' all the time, scolds a roommate for pestering someone. Does this sound natural?",
    "ctx": 1,
    "kind": "crude",
@@ -167,7 +167,7 @@
    "kind": "banter",
    "before": [
     "Rekel sem:",
-    "– Stari tu Stari?",
+    "– Pir tu pir? Torej od starešine do starešine?",
     "Hooman je rekel:"
    ]
   }

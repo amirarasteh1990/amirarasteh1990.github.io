@@ -12,7 +12,7 @@
    "ctx": 1,
    "kind": "crude",
    "before": [
-    "Nekaj časa ni prišel glas nikogar. Hooman je rekel:"
+    "Nekaj časa ni nihče spregovoril. Hooman je rekel:"
    ]
   },
   {
@@ -56,7 +56,7 @@
    "ctx": 1,
    "kind": "child",
    "before": [
-    "Ghassem je spet rekel kaj. Potem je rekel:"
+    "Ghassem je spet nekaj rekel. Potem je rekel:"
    ]
   },
   {
@@ -141,7 +141,7 @@
   {
    "id": "01/0166#1",
    "where": "01/0166",
-   "text": "Samo šalimo se, da se smejemo, Nana-pesar-jan. Bi šel? Če bi šel, bi bila moja srčna želja.",
+   "text": "Samo šalimo se, da se smejemo, Nana-pesar-jan. Kot da bi kdaj šel. Če bi šel, bi se mi izpolnila srčna želja.",
    "q": "Maman says they are only joking, and if her husband ever left, it would answer her prayers. Does this sound like her?",
    "ctx": 1,
    "kind": "maman",
@@ -157,13 +157,13 @@
    "ctx": 1,
    "kind": "poetry",
    "before": [
-    "Hooman je odprl knjigo in rekel:"
+    "Hooman je odprl knjigo in prebral:"
    ]
   },
   {
    "id": "03/0528#8",
    "where": "03/0528",
-   "text": "Pri novoletni sofri, ko sem bral svojo pesem o materi, je Maman namesto da bi bila vesela postala zaskrbljena.",
+   "text": "Pri novoletni sofri, ko sem bral svojo pesem o materi, je Maman, namesto da bi bila vesela, postala zaskrbljena.",
    "q": "He read his poem to his mother at the very moment the year turned at Norouz. Does this line make that moment clear?",
    "ctx": 0,
    "kind": "narration"

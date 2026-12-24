@@ -7,12 +7,12 @@
   {
    "id": "04b/0736#1",
    "where": "04b/0736",
-   "text": "Brž ko se pojavi tvoje ime, se mi naježijo ušesa.",
-   "q": "He tells the girl his ears prick up whenever her name comes up. Does 'se mi naježijo ušesa' sound natural?",
+   "text": "Brž ko se pojavi tvoje ime, našpičim ušesa.",
+   "q": "He tells the girl his ears prick up whenever her name comes up. Does 'našpičim ušesa' sound natural?",
    "ctx": 1,
    "kind": "dialogue",
    "before": [
-    "– No, ko tako sedim po fakulteti, med pogovori fantov iščem tvoje ime."
+    "– No, ko tako sedim po fakulteti, v pogovorih drugih iščem tvoje ime."
    ]
   },
   {
@@ -29,7 +29,7 @@
   {
    "id": "04b/0738#8",
    "where": "04b/0738",
-   "text": "Oh, ko bi ti le nekega dne lahko z nohti predrla tista tvoja ušesa, da se ne bi več ježila.",
+   "text": "Oh, ko bi ti le nekega dne lahko z nohti predrla tista tvoja ušesa, da jih ne bi več špičil.",
    "q": "She playfully threatens to pierce his ears with her nails so they stop pricking up. Does this sound natural?",
    "ctx": 1,
    "kind": "dialogue",
@@ -51,7 +51,7 @@
   {
    "id": "06/0118#10",
    "where": "06/0118",
-   "text": "Stari so vedno govorili, da besede nič ne stanejo — so samo vroč zrak.",
+   "text": "Stari so vedno govorili, da besede nič ne stanejo — so samo veter.",
    "q": "Maman quotes an old saying that words cost nothing. Does it sound like a folk saying?",
    "ctx": 1,
    "kind": "maman",
@@ -82,11 +82,11 @@
    "id": "04b/1320#4",
    "where": "04b/1320",
    "text": "bolj ko se potopiš v njegovo globino, bolj ti zjebe glavo",
-   "q": "He recalls the girl's crude phrase about the painting and applies it to a poem. Does 'hujša je usrana vrtoglavica' read naturally here?",
+   "q": "He recalls the girl's crude phrase about the painting and applies it to a poem. Does 'bolj ti zjebe glavo' read naturally here?",
    "ctx": 1,
    "kind": "joke",
    "before": [
-    "In s tresočimi rokami sem naglo prelistaval gazele, da bi našel beit iz Hafeza, ob katerem se, kakor je rekla tisto drugo dekle,"
+    "In s tresočimi rokami sem naglo prelistaval gazele, da bi našel beit iz Hafeza, ob katerem, kakor je reklo tisto drugo dekle,"
    ]
   },
   {
@@ -109,30 +109,30 @@
    "ctx": 1,
    "kind": "joke",
    "before": [
-    "…kihne na eni strani ulice in človek na drugi strani se okuži in umre. Tega nisem nikoli videla ali slišala. Niti ljudje iz Bibine generacije nam niso pripovedovali o čem takem. Bil je na primer tifoid, ali tuberkuloza, ali ošpice. Tistim so rekli smrtonosni. Hmm, niti tiste niso pobile toliko."
+    "…na eni strani ulice in človek na drugi strani se okuži in umre. Tega nisem nikoli videla ali slišala. Niti ljudje iz Bibine generacije nam niso pripovedovali o čem takem. Bil je na primer tifus, ali tuberkuloza, ali ošpice. Tistim so rekli smrtonosne bolezni. Hmm, niti tiste niso pobile toliko."
    ]
   },
   {
    "id": "04b/0690#2",
    "where": "04b/0690",
-   "text": "Dovolj bi bilo, da se profesorjem elektrotehnike in strojništva pred toliko leti ne bi nasršilo vzeti stavbe Abu-Reyhan ladjedelniški fakulteti",
-   "q": "Hooman says crudely that the professors lusted after another department's building. Does 'ne bi nasršilo' read naturally?",
+   "text": "Dovolj bi bilo, da se profesorjem elektrotehnike in strojništva pred toliko leti ne bi dvignil kurac ob misli na odvzem stavbe Abu-Reyhan ladjedelniški fakulteti",
+   "q": "Hooman says crudely that the professors lusted after another department's building. Does 'ne bi dvignil kurac' read naturally?",
    "ctx": 1,
    "kind": "crude",
    "before": [
-    "– Vse, kar je tisti človek počel, je bilo samomorilsko. Nič pri njem ni bilo kakor pri normalnem človeku. Eh, kaj pa vem. Še zdaj se mi misli pogosto zataknejo pri njem. Včasih si mislim, da bi se izmed tisočih dogodkov lahko samo eden ne zgodil, da se ne bi zgodilo nekaj drugega."
+    "– Vse, kar je tisti človek počel, je bilo samomorilsko. Nič pri njem ni bilo kakor pri normalnem človeku. Eh, kaj pa vem. Še zdaj se mi misli pogosto zataknejo pri njem. Včasih si mislim, da bi bilo dovolj, da se samo eden izmed tisočih dogodkov ne bi zgodil, pa se tisto na koncu ne bi zgodilo."
    ]
   },
   {
    "id": "04b/1392#10",
    "where": "04b/1392",
-   "text": "luč mojih sanj mežika",
+   "text": "Luč mojih sanj mežika",
    "q": "His poem: now the light of his dreams only blinks. Does this line read as poetry?",
    "ctx": 2,
    "kind": "poetry",
    "before": [
-    "svetilka mojih sanj se je prižgala",
-    "zdaj si odšla"
+    "Luč mojih sanj se je prižgala",
+    "Zdaj si odšla"
    ]
   },
   {
@@ -167,7 +167,7 @@
    "ctx": 1,
    "kind": "dialogue",
    "before": [
-    "…muke pri zamišljanju besed, ki sem jih rekel Niloofar, pravim, da Niloofar me ni sprejela ne zaradi mojih besed, temveč bolj zato, ker sem vztrajal pri skrivnostnosti in ker nikoli, ne pred razkritjem svojih čustev ne po njem, nisem šel naravnost k Niloofar v notranjosti fakultete. Napisala je:"
+    "…da bi se rešil muke pri zamišljanju besed, ki sem jih rekel Niloofar, pravim, da me Niloofar ni sprejela ne zaradi mojih besed, temveč bolj zato, ker sem vztrajal pri skrivnostnosti in ker nikoli, ne pred razkritjem svojih čustev ne po njem, nisem šel naravnost k Niloofar na fakulteti. Napisala je:"
    ]
   }
  ]
