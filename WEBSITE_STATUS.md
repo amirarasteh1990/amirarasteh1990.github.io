@@ -570,7 +570,8 @@ Every book and painting download links to
 hand-written Opening pages), with `rel="nofollow"`. The Worker records one event
 (time, file, country, network owner, browser/bot, user agent, referring site; never an
 IP address) and redirects to the GitHub release asset, which GitHub still counts.
-`python download_log.py` summarises the events and flags bursts; the key is in
+`python download_log.py` summarises the events and flags bursts (`--people --days 8` shows
+only the likely real people, new or seen before); the key is in
 `~/.sedaha_stats_key`. Setup and limits: `guestbook-worker/README.md`.
 
 ## Native-check pages for 103 languages (2026-11-16)

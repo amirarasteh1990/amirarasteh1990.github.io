@@ -11,6 +11,7 @@ GitHub release, which still counts it as before (download_counts.py, `show downl
     python download_log.py --days 30
     python download_log.py --day 2026-11-17 --raw    # every event of one day (TSV)
     python download_log.py --file Japanese --days 30 # one edition: where it was fetched from
+    python download_log.py --people --days 8         # only the likely real people, new or seen before
 
 The key lives in ~/.sedaha_stats_key (outside the repo) and as the Worker secret
 STATS_KEY; only someone holding it can read the events. Output is ASCII only (the
@@ -23,12 +24,14 @@ import collections
 import datetime as dt
 import json
 import os
+import re
 import secrets
 import ssl
 import subprocess
 import sys
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 WORKER = "https://arasteh-guestbook.amir-arasteh.workers.dev/"
@@ -54,6 +57,15 @@ HOSTING_ASNS = {
     "8075": "Microsoft", "14061": "DigitalOcean", "24940": "Hetzner", "16276": "OVH",
     "63949": "Akamai/Linode", "20473": "Vultr", "31898": "Oracle Cloud", "9009": "M247",
 }
+
+
+# --people: networks (AS numbers, one per line) whose Android phone is our own and is left out.
+# Kept outside the repo, like the key, because this repo is public.
+OWN_FILE = Path.home() / ".sedaha_own_networks"
+OWN_ASNS = set(OWN_FILE.read_text(encoding="utf-8").split()) if OWN_FILE.is_file() else set()
+LOG_START = dt.date(2026, 11, 16)
+OLD_CHROME = 6      # a Chrome/Edge this many versions behind the newest one seen = proxy crawler
+MASS_FILES = 10     # more files than this from one network and device in one day = mass downloader
 
 
 def kind(e: dict) -> str:
@@ -166,6 +178,66 @@ def summarise(day: str, events: list[dict]) -> None:
               f"country {land or '?'}, agent {a(agent) or '(none)'}")
 
 
+def device(ua: str) -> str:
+    system = next((name for mark, name in (
+        ("Android", "Android phone"), ("iPhone", "iPhone"), ("iPad", "iPad"),
+        ("Macintosh", "Mac"), ("Windows", "Windows PC"), ("Linux", "Linux PC")) if mark in ua), "?")
+    for mark, name in (("SamsungBrowser", "Samsung browser"), ("FxiOS", "Firefox"),
+                       ("Firefox", "Firefox"), ("Edg", "Edge"), ("OPR", "Opera"),
+                       ("CriOS", "Chrome"), ("Chrome", "Chrome"), ("Safari", "Safari")):
+        if mark in ua:
+            return f"{system}, {name}"
+    return f"{system}, ?"
+
+
+def chrome_version(e: dict) -> int:
+    """Chrome/Edge version, or 0 when it says nothing (Samsung's engine lags on purpose)."""
+    ua = e.get("u", "")
+    found = re.search(r"(?:Chrome|CriOS)/(\d+)", ua)
+    return int(found.group(1)) if found and "SamsungBrowser" not in ua else 0
+
+
+def people(events: list[dict], since: str) -> None:
+    """The downloads since `since` that look like real people; older events only tell who is new."""
+    def who(e: dict) -> tuple:
+        return (e.get("c", ""), str(e.get("n", "")), device(e.get("u", "")))
+
+    newest = max((chrome_version(e) for e in events if kind(e) == "browser"), default=0)
+    per_day = collections.Counter((e["t"][:10], who(e)) for e in events)
+    likely, maybe = collections.defaultdict(list), collections.defaultdict(list)
+    dropped, recent = collections.Counter(), 0
+    for e in sorted(events, key=lambda e: e["t"]):
+        now, ua, version = e["t"][:10] >= since, e.get("u", ""), chrome_version(e)
+        recent += now
+        mobile = any(m in ua for m in ("Android", "iPhone", "iPad"))
+        if kind(e) != "browser":
+            why = "robots and cloud networks"
+        elif str(e.get("n", "")) in OWN_ASNS and "Android" in ua and "SamsungBrowser" not in ua:
+            why = "our own phone"
+        elif per_day[(e["t"][:10], who(e))] > MASS_FILES:
+            why = "mass downloads"
+        elif version and version < newest - OLD_CHROME:
+            why = "old Chrome (proxy crawler)"
+        elif not e.get("f") and not mobile:
+            why = "computer, no page it came from (proxy crawler)"
+        else:
+            (likely if e.get("f") else maybe)[who(e)].append(e)
+            continue
+        dropped[why] += now
+    print(f"since {since}: {recent} downloads; newest Chrome seen {newest}")
+    for title, groups in (("LIKELY REAL PEOPLE", likely), ("MAYBE (phone, no page it came from)", maybe)):
+        shown = {k: v for k, v in groups.items() if v[-1]["t"][:10] >= since}
+        print(f"\n{title}: {len(shown)}")
+        for (land, _, dev), ev in shown.items():
+            first = ev[0]["t"][:10]
+            print(f"  {'NEW' if first >= since else 'seen before, first ' + first}: {a(land)}, "
+                  f"{a(ev[0].get('o', ''))}, {dev}")
+            for e in ev:
+                if e["t"][:10] >= since:
+                    print(f"      {e['t'][:16]} UTC  {a(e.get('r', ''))}  {a(e.get('a', ''))}")
+    print("\nleft out: " + (", ".join(f"{k} {v}" for k, v in dropped.most_common() if v) or "nothing"))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Summarise who downloads the books and paintings.")
     ap.add_argument("--setup", action="store_true", help="make/store the private key (once)")
@@ -174,6 +246,8 @@ def main() -> int:
     ap.add_argument("--day", help="one day, YYYY-MM-DD (UTC)")
     ap.add_argument("--raw", action="store_true", help="print every event as TSV")
     ap.add_argument("--file", help="only files whose name contains this, e.g. Japanese or .epub")
+    ap.add_argument("--people", action="store_true",
+                    help="only the likely real people of the last --days days, new or seen before")
     args = ap.parse_args()
     if args.setup:
         return setup(args.new_key)
@@ -182,6 +256,14 @@ def main() -> int:
         return 1
     key = KEY_FILE.read_text(encoding="utf-8").strip()
     today = dt.datetime.now(dt.timezone.utc).date()
+    if args.people:
+        since = str(today - dt.timedelta(days=args.days - 1))
+        start = max(LOG_START, today - dt.timedelta(days=390))      # the log keeps 400 days
+        days = [str(start + dt.timedelta(days=n)) for n in range((today - start).days + 1)]
+        with ThreadPoolExecutor(6) as pool:
+            fetched = list(pool.map(lambda day: fetch_day(day, key), days))
+        people([e for day in fetched for e in day], since)
+        return 0
     days = [args.day] if args.day else [str(today - dt.timedelta(days=n))
                                           for n in range(args.days - 1, -1, -1)]
     shown = 0
