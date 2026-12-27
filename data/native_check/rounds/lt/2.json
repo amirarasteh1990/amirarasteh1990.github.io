@@ -105,7 +105,7 @@
    "rows": [
     {
      "id": "04b/1314#conf",
-     "text": "Trisdešimt du mėnesius jus myliu. Iš tolo. Jums nežinant. Tyloje, be vieno žodžio. Galbūt pasakysite, kad tai neįmanoma – kad tai negali būti tikra, kad tai tik fantazija. Bet tai tikra, ir aš tikrai jus myliu.",
+     "text": "Trisdešimt du mėnesius jus myliu. Iš tolo. Jums nežinant. Tyloje, be vieno žodžio. Galbūt pasakysite, kad taip nebūna, kad tai neįmanoma, kad tai tik fantazija, o ne tikrovė. Bet taip nutiko, ir aš tikrai jus myliu.",
      "note": "persiškai jis į ją kreipiasi oficialiai, mandagiuoju „jūs“"
     }
    ]
@@ -124,7 +124,7 @@
    "rows": [
     {
      "id": "Opening/0007#op1",
-     "text": "Čia nieko nevyksta. Čia nieko nebus ištaisyta, nieko nebus sugriauta. Jokio aiškinimo neateis. Jokios išvados.",
+     "text": "Čia nieko nevyksta. Čia nieko nebus ištaisyta, nieko nebus sugriauta. Jokio aiškinimo nebus. Jokios išvados.",
      "note": null
     },
     {
@@ -134,7 +134,7 @@
     },
     {
      "id": "Opening/0007#op3",
-     "text": "Kaip vaikystėje, kai Maman narstydavo siūlus iš senų drabužių, o mes imdavome siūlą ir sukdavome ratus po namus, kad siūlai nesikauptų į krūvą.",
+     "text": "Kaip vaikystėje, kai Maman ardydavo senus megztus drabužius, o mes imdavome siūlą ir sukdavome ratus po namus, kad siūlai nesikauptų į krūvą.",
      "note": "Maman persiškai reiškia „motina“; žodis sąmoningai paliktas neišverstas. Kol ji narsto siūlus, vaikai nešioja siūlą po namus."
     },
     {
@@ -178,12 +178,12 @@
    "rows": [
     {
      "id": "04a/0024#drill",
-     "text": "Batalionas, pirmyn žygiuoti!",
+     "text": "Batalione, pirmyn žygiuoti!",
      "note": null
     },
     {
      "id": "04a/0026#drill",
-     "text": "Pirmojo misijos etapo pradžia. Batalionas, kairėn pasisukti!",
+     "text": "Pirmojo misijos etapo pradžia. Batalione, kairėn pasisukti!",
      "note": null
     }
    ]
@@ -236,17 +236,17 @@
     },
     {
      "id": "04b/1267#poem",
-     "text": "Ant visko galima rašyti / išskyrus ant vandens / o jei kirsi jūrą / rašyk ant vandens savo paties krauju / kad tas, kuris seks tavo pėdomis / žinotų, kad / įsimylėjėliai ir / girtuokliai ir / sudegusieji / praėjo šiuo keliu.",
+     "text": "Ant visko galima rašyti / išskyrus ant vandens / o jei kirsi jūrą / rašyk ant vandens savo paties krauju / kad tas, kuris seks tavo pėdomis / žinotų, kad / įsimylėjėliai ir / girtieji ir / sudegusieji / praėjo šiuo keliu.",
      "note": "senas persų poeto Charakanio eilėraštis, užrašytas ant klasės lentos"
     },
     {
      "id": "03/0244#poem",
-     "text": "... Solomono žiedo neimčiau už nieką, ant kurio kartais ranka ...",
+     "text": "– ... Saliamono žiedo neimčiau už nieką, ant kurio kartais ranka ...",
      "note": "klasikinio persų poeto Hafezo eilutė; nutraukta, kaip ir knygoje"
     },
     {
      "id": "03/0622#poem",
-     "text": "Esu Smuklės Seniūno tarnas, kurio malonė ...",
+     "text": "Aš esu tarnas Smuklės Seniūno, kurio malonė ...",
      "note": "klasikinio persų poeto Hafezo eilutė; nutraukta, kaip ir knygoje"
     },
     {
@@ -294,8 +294,13 @@
    "note_on": "change",
    "rows": [
     {
+     "id": "04b/0279#word_",
+     "text": "– Štai būtent, sakau, nesi ambicingas, įsižeidi ir skaitai, nežinau, „neverta galvos netekti“ ir panašiai.",
+     "note": "\"neverta galvos netekti\" = eilėraščio žodžiai: dėl to neverta prarasti galvos"
+    },
+    {
      "id": "02/0001#word_",
-     "text": "Mano širdyje šviesu: rytoj, kai atidarysiu akis, viskas bus baigta ir tamsa vėl grįš į mano sapnus.",
+     "text": "Mano širdyje šviesu: rytoj, kai atsimerksiu, viskas bus baigta ir tamsa vėl grįš į mano sapnus.",
      "note": "\"Mano širdyje šviesu\" = jaučiuosi kupinas vilties, tikras dėl rytojaus"
     }
    ]

@@ -76,12 +76,12 @@
    "rows": [
     {
      "id": "04b/1320#nerv",
-     "text": "A trasúcimi sa rukami som prekotne listoval ghazalmi, hľadajúc ten beit od Háfeza, pri ktorom, rovnako ako pri tej maľbe, ako povedala tá druhá dievčina, čím hlbšie sa doň ponoríme, tým viac nám z neho jebe",
+     "text": "A trasúcimi sa rukami som prekotne prelistúval ghazaly, hľadajúc ten beit od Háfeza, pri ktorom, rovnako ako pri tej maľbe, ako povedala tá druhá dievčina, čím hlbšie sa doň ponoríme, tým viac nám z neho jebe",
      "note": "opakuje hrubé slovo, ktoré si o istej maľbe vymyslelo jedno dievča · beit = dvojveršie perzskej básne · ghazal = klasická perzská ľúbostná báseň"
     },
     {
      "id": "04b/1321#nerv1",
-     "text": "Ako to – čím viac premýšľaš o týchto desiatich slovách, tým viac ti z toho jeb... teda, tým väčší závrat dostaneš.",
+     "text": "Rovnako ako pri nej – čím viac premýšľaš o týchto desiatich slovách, tým viac ti z toho jeb... teda, tým väčší závrat dostaneš.",
      "note": "takmer znova povie to hrubé slovo, ale zarazí sa"
     },
     {
@@ -124,7 +124,7 @@
    "rows": [
     {
      "id": "Opening/0007#op1",
-     "text": "Tu sa nič nedeje. Nič sa tu nedá do poriadku ani nezborí. Žiadny výklad neprichádza. Žiadny záver.",
+     "text": "Tu sa nič nedeje. Nič sa tu nenapraví ani nezborí. Žiadny výklad neprichádza. Žiadny záver.",
      "note": null
     },
     {
@@ -246,7 +246,7 @@
     },
     {
      "id": "03/0622#poem",
-     "text": "Som sluhom Staršieho z Krčmy, ktorého milosť ...",
+     "text": "Som sluhom Staršieho Krčmy, ktorého priazeň ...",
      "note": "verš od Háfeza, klasického perzského básnika; prerušený ako v knihe"
     },
     {
@@ -276,7 +276,7 @@
     },
     {
      "id": "04b/0935#poem",
-     "text": "„Pre Atára je lepšie plakať až do svitania“ alebo „teraz je viac zabitý“?",
+     "text": "– „Pre Attára je lepšie plakať až do svitania“ alebo „teraz je viac zabitý“?",
      "note": "kamarát sa pýta, ktorú z dvoch piesní; každá je pomenovaná podľa verša z básne od Atára, klasického perzského básnika"
     }
    ]
@@ -294,8 +294,13 @@
    "note_on": "change",
    "rows": [
     {
+     "id": "03/0412#word_",
+     "text": "Chlapec stojí vedľa dlhej asfaltovej cesty, ktorá spája bránu Háfez s bránou Valiasr na univerzite, a podáva malé papieriky okoloidúcim.",
+     "note": "\"malé papieriky\" = malé lístky, ktoré rozdáva okoloidúcim"
+    },
+    {
      "id": "01/0152#word_",
-     "text": "Jéééj. Kiežby som vedel, čo sa odohráva v Nini-janinej hlave.",
+     "text": "Jéééj. Kiežby som vedel, čo sa odohráva v hlave Nini-jan.",
      "note": "\"Jéééj\" = dlhý, nežný povzdych od radosti"
     },
     {
@@ -315,8 +320,8 @@
     },
     {
      "id": "04a/0002#word_",
-     "text": "Ehe, Amir, našla som ťa.",
-     "note": "\"Ehe\" = radostné „ó!“, keď nájde dieťa"
+     "text": "Jé, Amir, našla som ťa.",
+     "note": "\"Jé\" = radostné zvolanie, keď nájde dieťa"
     },
     {
      "id": "04a/0020#word_",
@@ -325,8 +330,8 @@
     },
     {
      "id": "04a/0054#word_",
-     "text": "Fuj, unavil som sa.",
-     "note": "\"Fuj\" = Uf, unavené zastonanie"
+     "text": "Uf, unavil som sa.",
+     "note": "\"Uf\" = unavené zastonanie"
     },
     {
      "id": "04b/0175#word_",
@@ -335,7 +340,7 @@
     },
     {
      "id": "04b/0228#word_",
-     "text": "Pred rokom dvoma som od Orlie Oko News počul, že ten frajerko odišiel do Austrálie tiež, tak akosi za dievčaťom, ktoré ste obaja milovali.",
+     "text": "Pred rokom-dvoma som od Orlie Oko News počul, že ten frajerko odišiel do Austrálie tiež, tak akosi za dievčaťom, ktoré ste obaja milovali.",
      "note": "\"ten frajerko\" = márnivý chvastúň, švihák (posmešne)"
     },
     {
@@ -355,8 +360,8 @@
     },
     {
      "id": "04b/0421#word_",
-     "text": "Leopard Farid, ovládni si nervy a nerob samovražedný kúsok.",
-     "note": "\"vražedný kúsok\" = unáhlený, divoký kúsok (opakujúci sa vtip)"
+     "text": "Leopard Farid, ovládni si nervy a nepodnikaj samovražedný útok.",
+     "note": "\"samovražedný útok\" = unáhlený, divoký kúsok (opakujúci sa vtip)"
     },
     {
      "id": "04b/0575#word_",
@@ -365,7 +370,7 @@
     },
     {
      "id": "04b/0743#word_",
-     "text": "Ležal som v tme izby a škárou vo dverách som videl Ghassema, ako sedí v hale pred televízorom a lúska semienka, a Maman sedela vedľa neho.",
+     "text": "Ležal som v tme izby a škárou vo dverách som videl Ghassema, ako sedí v hale pred televízorom a lúska semienka, a vedľa neho Maman.",
      "note": "\"v hale\" = v hale (hlavnej obývacej izbe)"
     },
     {
@@ -375,8 +380,8 @@
     },
     {
      "id": "04b/0784#word_",
-     "text": "Ty si ale sníki.",
-     "note": "\"sníki\" = anglické „sneaky“ (prefíkaný), hravo vložené do vety"
+     "text": "Ty si ale sneaky.",
+     "note": "\"sneaky\" = anglické slovo (prefíkaný), hravo vložené do vety"
     },
     {
      "id": "06/0165#word_",

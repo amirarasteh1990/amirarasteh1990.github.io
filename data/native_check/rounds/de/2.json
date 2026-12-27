@@ -105,7 +105,7 @@
    "rows": [
     {
      "id": "04b/1314#conf",
-     "text": "Ich liebe Sie seit zweiunddreißig Monaten. Von weitem. Ohne dass Sie es wissen. Im Stillen, ohne ein einziges Wort. Sie könnten sagen, es ist unmöglich – dass es nicht sein kann, dass es Fantasie ist. Aber es ist so, und ich liebe Sie wirklich.",
+     "text": "Ich liebe Sie seit zweiunddreißig Monaten. Von weitem. Ohne dass Sie es wissen. Im Stillen, ohne ein einziges Wort. Sie könnten sagen, es ist unmöglich – dass es nicht sein kann, dass es Fantasie ist und nicht wirklich. Aber es ist passiert, und ich liebe Sie wirklich.",
      "note": "im Persischen spricht er sie förmlich an, mit dem höflichen Sie"
     }
    ]
@@ -293,6 +293,11 @@
    "note_label": "Wie würdest du es sagen?",
    "note_on": "change",
    "rows": [
+    {
+     "id": "04b/0193#word_",
+     "text": "Bestenfalls bekamen die Heimbeauftragten blauen Teppichboden statt des staubfarbenen.",
+     "note": "\"Heimbeauftragten\" = die Leute, die im Studentenwohnheim die Aufsicht führen"
+    },
     {
      "id": "03/0118#word_",
      "text": "– Was für ein Feger.",

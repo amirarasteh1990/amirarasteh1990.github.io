@@ -105,7 +105,7 @@
    "rows": [
     {
      "id": "04b/1314#conf",
-     "text": "Cela fait trente-deux mois que je vous aime. De loin. Sans que vous le sachiez. En silence. Sans un seul mot. Vous direz peut-être que ce n'est pas possible, que cela ne se peut pas, que c'est imaginaire et non réel. Mais cela est, et je vous aime vraiment.",
+     "text": "Cela fait trente-deux mois que je vous aime. De loin. Sans que vous le sachiez. En silence. Sans un seul mot. Vous direz peut-être que ce n'est pas possible, que cela ne se peut pas, que c'est imaginaire et non réel. Mais c'est arrivé, et je vous aime vraiment.",
      "note": "en persan, il lui parle de façon formelle, avec le « vous » de politesse"
     }
    ]
@@ -256,7 +256,7 @@
     },
     {
      "id": "04b/0271#poem",
-     "text": "...De la poésie enchanteresse de Hafez, n'est conscient que celui qui connaît la grâce poétique et sait parler persan.",
+     "text": "– ... De la poésie enchanteresse de Hafez, n'est conscient que celui qui connaît la grâce poétique et sait parler persan.",
      "note": "un vers de Hafez, poète persan classique ; coupé comme dans le livre"
     },
     {
@@ -276,7 +276,7 @@
     },
     {
      "id": "04b/0935#poem",
-     "text": "« Est-il plus doux qu'Attar pleure jusqu'à l'aube », ou « est-il plus terrassé à présent » ?",
+     "text": "– « Il est plus doux qu'Attar pleure jusqu'à l'aube », ou « le voilà à présent plus terrassé » ?",
      "note": "un ami demande laquelle de deux chansons ; chacune est désignée par un vers d'un poème d'Attar, poète persan classique"
     }
    ]
@@ -294,9 +294,14 @@
    "note_on": "change",
    "rows": [
     {
+     "id": "04b/0221#word_",
+     "text": "J'avais fait mes bagages pour partir vers le terminal de Tehranpars.",
+     "note": "\"terminal\" = la gare routière d’où partent les autocars"
+    },
+    {
      "id": "03/0278#word_",
-     "text": "D'une certaine façon on peut dire qu'ils ont conquis l'université. Karroubi c'est l'amour, en toute honnêteté.",
-     "note": "\"Karroubi c'est l'amour\" = Karroubi est génial (argot de jeunes, enthousiaste) · Karroubi : candidat à l’élection présidentielle iranienne de 2009"
+     "text": "D'une certaine façon on peut dire qu'ils ont conquis l'université. Karroubi, c'est l'amour, en toute honnêteté.",
+     "note": "\"Karroubi, c'est l'amour\" = Karroubi est génial (argot de jeunes, enthousiaste) · Karroubi : candidat à l’élection présidentielle iranienne de 2009"
     }
    ]
   }

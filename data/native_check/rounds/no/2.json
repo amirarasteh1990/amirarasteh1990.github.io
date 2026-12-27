@@ -105,7 +105,7 @@
    "rows": [
     {
      "id": "04b/1314#conf",
-     "text": "I trettito måneder har jeg elsket Dem. Fra avstand. Uten at De visste det. I stillhet, uten et eneste ord. De sier kanskje at det er umulig – at det ikke kan være virkelig, at det er ren fantasi. Men det er virkelig, og jeg elsker Dem virkelig.",
+     "text": "I trettito måneder har jeg elsket Dem. Fra avstand. Uten at De visste det. I stillhet, uten et eneste ord. De sier kanskje at det ikke går an, at det er umulig, at det er ren fantasi og ikke virkelig. Men det har skjedd, og jeg elsker Dem virkelig.",
      "note": "på persisk snakker han formelt til henne, med høflighetsformen «De»"
     }
    ]
@@ -158,7 +158,7 @@
    "rows": [
     {
      "id": "03/0675#screw",
-     "text": "Etter det var det bildet ikke lenger bundet til mørket bak den lukkede døren til huset vårt, som en skrue med utslitte gjenger. Hver gang en masse mørke la seg over et tynt lag lys, ble jeg mot min vilje trukket tilbake inn i mørket der jeg en gang hadde stått fanget bak døren vår.",
+     "text": "Etter det var det bildet, som en skrue med utslitte gjenger, ikke lenger festet til mørket bak den lukkede døren til huset vårt. Hver gang en masse av mørke la seg over et tynt lag lys, ble jeg mot min vilje trukket tilbake inn i mørket der jeg en gang hadde stått fanget bak døren vår.",
      "note": null
     }
    ],
@@ -241,12 +241,12 @@
     },
     {
      "id": "03/0244#poem",
-     "text": "... Den seglringen til Salomo ville jeg ikke ta imot for noen pris, for av og til hviler på den hånden til ...",
+     "text": "– ... Den seglringen til Salomo ville jeg ikke ta imot for noen pris, for på den hviler av og til hånden til ...",
      "note": "en linje av Hafez, en klassisk persisk dikter; avbrutt som i boken"
     },
     {
      "id": "03/0622#poem",
-     "text": "Jeg er tjener hos tavernens eldste, hvis nåde ...",
+     "text": "Jeg er tjener hos Tavernens Eldste, hvis nåde ...",
      "note": "en linje av Hafez, en klassisk persisk dikter; avbrutt som i boken"
     },
     {
@@ -266,7 +266,7 @@
     },
     {
      "id": "04b/0742#poem",
-     "text": "når jeg minnes den elskede og hjemstavnen, vil jeg gråte så bittert at fra verden veiene og skikkene ved reisen ...",
+     "text": "som går: «Når jeg minnes den elskede og hjemstavnen, vil jeg gråte så bittert at fra verden reisens vei og skikk ...",
      "note": "en linje av Hafez, en klassisk persisk dikter; hun avbryter ham her. Senere i boken leses hele linjen: «Når jeg minnes den elskede og hjemstavnen, vil jeg gråte så bittert at jeg fra verden utsletter både reisens vei og skikk.»"
     },
     {
@@ -293,6 +293,11 @@
    "note_label": "Hvordan ville du sagt det?",
    "note_on": "change",
    "rows": [
+    {
+     "id": "04b/0194#word_",
+     "text": "Det bleke blå i undertrøya hans, innrammet av rommets mørkegrønne vinduskarm, så blekere og kaldere ut enn noensinne – enda kaldere og mer sjelløst enn det døde blå på rommets vegger.",
+     "note": "\"undertrøya\" = en ermeløs trøye"
+    },
     {
      "id": "03/0278#word_",
      "text": "På en måte kan man si at de erobret universitetet. Karroubi er kjærlighet, virkelig.",
