@@ -705,7 +705,7 @@ LANGS = [
      "cta": "Atuagaq maannga aallartippoq. Kalaallisut naammassisaq aggersoq; taamanikkut atuagaq tamaat akeqanngitsumik atuarneqarsinnaavoq: persiskisut, tuluttut qallunaatullu."},
     {"code": "SE", "slug": "se", "lang": "se", "rtl": False, "locale": "se_NO", "en": "Northern Sami", "native": "Davvisámegiella",
      "og_title": "Sedaha (Sounds) álgu, davvisámegillii",
-     "og_desc": "Láŋga sániin, mat leat leamaš jienasat…",
+     "og_desc": "Sániid árppu luovus geahči, sániid mat oktii ledje jienat…",
      "cta": "Girji álgá dás. Ollislaš davvisámegiel almmuheapmi lea boahtimin; dassážii sáhttá olles girjji lohkat nuvttá: persagillii, eaŋgalsgillii ja dánskkagillii."},
     {"code": "AF", "slug": "af", "lang": "af", "rtl": False, "locale": "af_ZA", "en": "Afrikaans", "native": "Afrikaans",
      "og_title": "Die opening van Sedaha (Sounds), in Afrikaans",
