@@ -105,8 +105,8 @@
    "rows": [
     {
      "id": "04b/1314#conf",
-     "text": "I toogtredive måneder har jeg elsket dig. På afstand. Uden at du vidste det. I stilhed, uden et eneste ord. Du siger måske, det er umuligt, at det ikke kan være virkeligt, at det er ren fantasi. Men det er sket, og jeg elsker dig virkelig.",
-     "note": "på persisk taler han formelt til hende og bruger det høflige »De«"
+     "text": "I toogtredive måneder har jeg elsket Dem. På afstand. Uden at De vidste det. I stilhed, uden et eneste ord. De siger måske, det er umuligt, at det ikke kan være virkeligt, at det er ren fantasi. Men det er sket, og jeg elsker Dem virkelig.",
+     "note": "han taler formelt til hende og bruger det høflige »De«, som på persisk"
     }
    ]
   },
@@ -139,7 +139,7 @@
     },
     {
      "id": "Opening/0007#op4",
-     "text": "Nu vikler jeg ordenes tråd ud, og du tager dem op og bærer dem ind i din egen verden, så de ikke hober sig op her, i min verden.",
+     "text": "Nu vikler jeg ordenes tråd ud, og du, tag dem op og bær dem ind i din egen verden, så de ikke hober sig op her, i min verden.",
      "note": null
     }
    ]
@@ -158,7 +158,7 @@
    "rows": [
     {
      "id": "03/0675#screw",
-     "text": "Fra da af sad det billede, som en skrue med ødelagt gevind, ikke længere fast i mørket bag husets lukkede dør. Hver gang en masse af mørke lagde sig over et tyndt lag lys, blev jeg ufrivilligt trukket tilbage til det mørke, hvor jeg engang havde stået fanget bag husets dør.",
+     "text": "Fra da af var det billede som en skrue med ødelagt gevind og sad ikke længere fast i mørket bag husets lukkede dør. Hver gang en masse af mørke lagde sig over et tyndt lag lys, blev jeg ufrivilligt trukket tilbage til det mørke, hvor jeg engang havde stået fanget bag husets dør.",
      "note": null
     }
    ],
@@ -226,7 +226,7 @@
    "rows": [
     {
      "id": "04b/1387#poem",
-     "text": "Mine drømme var mørke / Jeg kunne intet se / Du kom / Lyset i mine drømme blev tændt / Nu er du borte / Lyset i mine drømme blinker nu / Jeg nærer intet håb om din tilbagevenden / Men hvis din vej fører dig forbi / kom ind i mine drømme igen / Mine drømme tror vist ikke på, at du er gået / de tror, du er faret vild og",
+     "text": "Mine drømme var mørke / Jeg kunne intet se / Du kom / Lyset i mine drømme blev tændt / Nu er du borte / Lyset i mine drømme blinker nu / Jeg nærer intet håb om din tilbagevenden / Men hvis din vej fører dig forbi / kom ind i mine drømme igen / Mine drømme tror vist ikke på, at du er gået / de tror, du er faret vild, og",
      "note": "fortællerens eget enkle digt til pigen, han mistede; det stopper med vilje midt i en sætning"
     },
     {
@@ -236,12 +236,12 @@
     },
     {
      "id": "04b/1267#poem",
-     "text": "På alt kan der skrives / undtagen på vand / og hvis du krydser havet / skriv på vandet med dit eget blod / så at den, der følger i dit kølvand / vil vide at / elskende og / berusede og / brændte / har vandret her.",
+     "text": "På alt kan der skrives / undtagen på vand / og hvis du krydser havet / skriv på vandet med dit eget blod / så at den, der følger i dit kølvand / vil vide, at / elskende og / berusede og / brændte / har vandret her.",
      "note": "et gammelt persisk digt af Kharaghani, skrevet på tavlen i et klasseværelse"
     },
     {
      "id": "03/0244#poem",
-     "text": "... Salomons signetring tager jeg ikke for nogen pris, for af og til hviler over den hånden af ...",
+     "text": "... Salomons signetring tager jeg ikke for nogen pris, for over den hviler af og til hånden af ...",
      "note": "en linje af Hafez, en klassisk persisk digter; afbrudt som i bogen"
     },
     {
@@ -256,7 +256,7 @@
     },
     {
      "id": "04b/0271#poem",
-     "text": "...Kun de er sig Hafez' bedårende digtning bevidst; de, der kender poetisk ynde og kan tale persisk.",
+     "text": "... Kun de er sig Hafez' bedårende digtning bevidst; de, der kender poetisk ynde og kan tale persisk.",
      "note": "en linje af Hafez, en klassisk persisk digter; afbrudt som i bogen"
     },
     {
@@ -340,8 +340,8 @@
     },
     {
      "id": "03/0278#word_",
-     "text": "Man kan på en måde sige, de erobrede universitetet. Karroubi er kærlighed, ærligt talt.",
-     "note": "\"Karroubi er kærlighed, ærligt talt\" = Karroubi er fantastisk (begejstret ungdomsslang) · Karroubi: kandidat ved præsidentvalget i Iran i 2009"
+     "text": "Man kan på en måde sige, de erobrede universitetet. Karroubi er kærlighed, sandelig og ærligt talt.",
+     "note": "\"Karroubi er kærlighed, sandelig og ærligt talt\" = Karroubi er fantastisk (begejstret ungdomsslang) · Karroubi: kandidat ved præsidentvalget i Iran i 2009"
     },
     {
      "id": "03/0297#word_",
@@ -400,7 +400,7 @@
     },
     {
      "id": "04b/0353#word_",
-     "text": "– Og i den lortesituation, hvilke antikviteter fik vi kastet på os?",
+     "text": "– Og i den lortesituation, hvilke antikviteter fik vi på halsen?",
      "note": "\"antikviteter\" = underlige, mærkelige typer (hånligt slang)"
     },
     {
@@ -430,12 +430,12 @@
     },
     {
      "id": "04b/0600#word_",
-     "text": "Det vigtige er, at når jeg går i supermarkedet, betaler jeg penge, køber min mælk og kage og sætter det til livs.",
-     "note": "\"sætter det til livs\" = spiser det (ligeud og morsomt sagt)"
+     "text": "Det vigtige er, at når jeg går i supermarkedet, betaler jeg penge, køber min mælk og kage og guffer det i mig.",
+     "note": "\"guffer det i mig\" = spiser det (ligeud og morsomt sagt)"
     },
     {
      "id": "04b/0721#word_",
-     "text": "– Ældi, i stedet for at ligge og slænge dig på sengen sådan og lege med dine nosser, så stå op og send dem. Det er et kup.",
+     "text": "– Ældi, i stedet for at ligge og slænge dig på sengen sådan og lege med nosserne, så stå op og send dem. Det er et kup.",
      "note": "\"Det er et kup\" = en god handel; det er det værd"
     },
     {
